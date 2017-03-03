@@ -3,7 +3,7 @@ All applications read simulation parameters, e.g. the DCA cluster, the temperatu
 `"name:"` type (default value)  
 Description.  
 
-In addition, we provide a complete (including mutually exclusive groups) [sample input file](https://github.com/eth-cscs/DCA/blob/doc/tools/complete_input.json).
+In addition, we provide a complete (including mutually exclusive groups) [sample input file]() [add link].
 
 ## Output parameters
 
@@ -284,7 +284,7 @@ Defined in <tt>domains_parameters.hpp</tt>.
 `"cluster":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
 Real space DCA cluster.  
 Given as coordinates with respect to the lattice basis.  
-To choose a cluster of a given size, consult this [exhaustive list](https://github.com/eth-cscs/DCA/blob/master/tools/cluster_definitions/cluster_definitions.txt) of 2D and 3D clusters.
+To choose a cluster of a given size, consult this [exhaustive list]() [add link] of 2D and 3D clusters.
 
 `"sp-host":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
 Real space host grid for single-particle functions, also called *(sp-)lattice*.  
