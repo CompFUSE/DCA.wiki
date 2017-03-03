@@ -35,11 +35,11 @@ We provide python scripts to run a [cooldown]() [add link] and for analyzing and
 
 ## Building steps
 
-1. Clone the [DCA++ repository]() to obtain the latest version of the master branch:
+1. Clone the [DCA++ repository](https://github.com/eth-cscs/DCA) to obtain the latest version of the master branch:
 
-		$ git clone https://github.com/eth-cscs/dca_ethz.git dca_source
+		$ git clone git@github.com:eth-cscs/DCA.git dca_source
 
-	Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/dca_ethz/releases).
+	Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/DCA/releases).
 
 2. Create a clean build directory and change to it:
 
@@ -57,7 +57,7 @@ We provide python scripts to run a [cooldown]() [add link] and for analyzing and
 		
 		$ cmake ../dca_source -D<variable1>=<value1> -D<variable2>=<value2> ...
 
-	The <tt>cmake</tt> command needs to be followed by the path to the source (here <tt>../dca_source</tt>) and can be supplemented by a list of [options](https://github.com/eth-cscs/dca_ethz/wiki/CMake-options) using the <tt>-D</tt> flag. Depending on the system, some of these variables have to be specified.
+	The <tt>cmake</tt> command needs to be followed by the path to the source (here <tt>../dca_source</tt>) and can be supplemented by a list of [options](https://github.com/eth-cscs/DCA/wiki/CMake-options) using the <tt>-D</tt> flag. Depending on the system, some of these variables have to be specified.
 
 	When CMake is run the first time, it automatically detects the C++ compiler and stores it in the variable <tt>CMAKE_CXX_COMPILER</tt>. Note that the compiler cannot be changed later. If you want to use a specific compiler (e.g. an MPI compiler wrapper), you can set it (in a clean build directory) with:
 
