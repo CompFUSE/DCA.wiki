@@ -1,0 +1,84 @@
+## Prerequisites
+
+Building DCA++ requires a set of tools and libraries:
+
+* C++14 compiler (tested: clang >= 3.5, gcc >= 4.9)
+
+* [CMake](https://cmake.org) >= 3.3  
+
+* [HDF5](https://support.hdfgroup.org/HDF5) with the C++ interface (tested: 1.8.13 and 1.10)
+
+* [FFTW3](http://www.fftw.org) **OR** an FFT library with the FFTW3 interface (e.g. Intel MKL)  
+
+* [BLAS](http://www.netlib.org/blas/) and [LAPACK](http://www.netlib.org/lapack/)
+
+Optional, but **recommended** are the following libraries:
+  
+* MPI
+
+* POSIX threads (Pthreads) 
+
+To enable the GPU support:
+
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0 and 8.0)
+
+* [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.0.0 with CUDA 7.0 and 2.2.0 with CUDA 8.0)
+
+Further optional requirements:
+
+* [EasyBuild](https://hpcugent.github.io/easybuild)  
+	We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems. Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
+
+* [Python](https://www.python.org), [NumPy](http://www.numpy.org), [SciPy](http://www.scipy.org), [Matplotlib](http://matplotlib.org), [h5py](http://www.h5py.org)  
+We provide python scripts to run a [cooldown]() [add link] and for analyzing and plotting simulation results.
+
+
+## Building steps
+
+1. Clone the [DCA++ repository]() to obtain the latest version of the master branch:
+
+		$ git clone https://github.com/eth-cscs/dca_ethz.git dca_source
+
+	Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/dca_ethz/releases).
+
+2. Create a clean build directory and change to it:
+
+		$ mkdir build && cd build
+
+	The directory tree should now look like:  
+
+		|____build (current working directory)
+		|____dca_source
+		
+	Note that *in-source builds* are not allowed.
+
+
+3. Use CMake to configure the build and generate the build files:
+		
+		$ cmake ../dca_source -D<variable1>=<value1> -D<variable2>=<value2> ...
+
+	The <tt>cmake</tt> command needs to be followed by the path to the source (here <tt>../dca_source</tt>) and can be supplemented by a list of [options](https://github.com/eth-cscs/dca_ethz/wiki/CMake-options) using the <tt>-D</tt> flag. Depending on the system, some of these variables have to be specified.
+
+	When CMake is run the first time, it automatically detects the C++ compiler and stores it in the variable <tt>CMAKE_CXX_COMPILER</tt>. Note that the compiler cannot be changed later. If you want to use a specific compiler (e.g. an MPI compiler wrapper), you can set it (in a clean build directory) with:
+
+		$ CXX=/opt/local/bin/clang++-mp-3.6 cmake ...
+
+4. Compile the applications and tests (if enabled):
+
+		$ make
+	
+	On multi-core machines, you can use make's <tt>-j</tt> option to parallelize the compilation and reduce the compilation time:
+	
+		$ make -j <number-of-cores>
+
+	If you want to see the full compiler and linker commands, add the verbose option:
+	
+		$ make VERBOSE=1
+
+
+5. If tests have been compiled, you can run them with:
+
+		$ make test
+Note that on hybrid systems, you have to set <tt>CRAY_CUDA_MPS</tt> (formerly <tt>CRAY_CUDA_PROXY</tt>) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
+	
+		$ export CRAY_CUDA_MPS=1
