@@ -406,9 +406,9 @@ Number of additional steps a walker does if all accumulators are busy.
 	        "measurements-per-process-and-accumulator": 200,
 
     	    "threaded-solver": {
-        	    "walkers": 3,
-            	"accumulators": 5,
-	            "additional-steps": 1
+    	    	"walkers": 3,
+    	    	"accumulators": 5,
+    	    	"additional-steps": 1
 	        }
 	    }
 	}
