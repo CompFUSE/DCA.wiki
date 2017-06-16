@@ -206,6 +206,9 @@ Stop the DCA<sup>(+)</sup> loop if this accuracy has been reached.
 Indices of orbitals that are treated interacting.  
 Note that this parameter must be consistent with the model that is used.
 
+`"do-finite-size-QMC":` boolean (false)  
+Do a finite-size QMC calculation (no mean-field).
+
 <br>
 **Subgroup** `"coarse-graining":`  
 `"k-mesh-recursion":` integer (0)  
@@ -255,6 +258,8 @@ Number of threads used in the HTS-solver.
 	        "self-energy-mixing-factor": 0.5,
 	        "interacting-orbitals": [0],
 	
+            "do-finite-size-QMC": false,
+
 	        "coarse-graining": {
 	        	"k-mesh-recursion": 3,
 	            "periods": 2,
