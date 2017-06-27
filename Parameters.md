@@ -209,7 +209,8 @@ Note that this parameter must be consistent with the model that is used.
 `"do-finite-size-QMC":` boolean (false)  
 Do a finite-size QMC calculation (no mean-field).
 
-<br>
+
+<br></br>
 **Subgroup** `"coarse-graining":`  
 `"k-mesh-recursion":` integer (0)  
 Number of recursion steps in the creation of the momentum space mesh.  
@@ -231,7 +232,7 @@ Number of threads used in the coarse-graining.
 Number of tail frequencies used for updating the chemical potential.
 
 
-<br>
+<br></br>
 **Subgroup** `"DCA+":`  
 `do-DCA+`: boolean (false)  
 Use the DCA<sup>+</sup> algorithm with a continuous lattice self-energy.
@@ -285,6 +286,7 @@ Defined in <tt>domains_parameters.hpp</tt>.
 
 **Group** `"domains":`
 
+<br></br>
 **Subgroup** `"real-space-grids":`  
 `"cluster":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
 Real space DCA cluster.  
@@ -300,7 +302,8 @@ Given as coordinates with respect to the lattice basis.
 Real space host grid for two-particle functions, also called *tp-lattice*. Only used in **DCA<sup>+</sup>**.  
 Given as coordinates with respect to the lattice basis.
 
-<br>
+
+<br></br>
 **Subgroup** `"imaginary-time":`  
 `"sp-time-intervals":` integer (128)  
 Used to initialize <tt>time_domain</tt>, whose elements are  
@@ -312,7 +315,8 @@ More precisely, it determines the *G*<sub>0</sub>-interpolation domain in CT-AUX
 `"time-intervals-for-time-measurements":` integer (1)  
 Used to initialize <tt>vertex_time_domain<TP_TIME_DOMAIN></tt> and <tt>vertex_time_domain<TP_TIME_DOMAIN_POSITIVE></tt>, where the latter is the domain for additional time measurements.
 
-<br>
+
+<br></br>
 **Subgroup** `"imaginary-frequency"`  
 `"sp-fermionic-frequencies":` integer (256)  
 Number of positive and negative fermionic Matsubara frequencies, respectively.  
@@ -327,7 +331,8 @@ The elements of the domain are (*n* = HTS-bosonic-frequencies):
 `"four-point-fermionic-frequencies":`  integer (1)  
 Used to initialize <tt>vertex_frequency_domain<COMPACT/COMPACT_POSITIVE/EXTENDED/EXTENDED_POSITIVE></tt>, that is the fermionic Matsubara frequency mesh for measuring four-point quantities.
 
-<br>
+
+<br></br>
 **Subgroup** `"real-frequency":`  
 `"min":` double (-10.)  
 `"max":` double (10.)  
@@ -391,7 +396,8 @@ Number of sweeps per measurement.
 `"measurements-per-process-and-accumulator":` integer (100)  
 Number of independent measurements each accumulator on each process executes.
 
-<br>
+
+<br></br>
 **subgroup** `"threaded-solver":`  
 Additional parameters for threaded Monte Carlo solvers.  
 `"walkers":` integer (1)  
