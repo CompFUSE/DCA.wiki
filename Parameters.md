@@ -439,6 +439,9 @@ Used if *CT-AUX* is selected as the cluster solver.
 The perturbation order in the CT-AUX algorithm increases linearly with the expasion parameter *K*.  
 While *K* is only subject to the restriction of being positive, values of the order of 1 have proven to be a good choice [3].
 
+`"initial-configuration-size":` integer (10)  
+The CT-AUX solver is initialized with `"initial-configuration-size"` random **interacting** vertices.
+
 `"initial-matrix-size":` integer (128)  
 Initial size of the CT-AUX matrices.
 
@@ -450,14 +453,15 @@ Do additional time measurements.
 
 #### Example
 
-	{
-	    "CT-AUX": {
-	        "expansion-parameter-K": 1.,
-	        "initial-matrix-size": 128,
-	        "submatrix-size": 64,
-	        "additional-time-measurements": true
-	    }
-	}
+    {
+        "CT-AUX": {
+            "expansion-parameter-K": 1.,
+            "initial-configuration-size": 100,
+            "initial-matrix-size": 128,
+            "submatrix-size": 64,
+            "additional-time-measurements": true
+        }
+    }
 
 ### CT-HYB
 
