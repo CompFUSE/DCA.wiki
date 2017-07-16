@@ -390,7 +390,7 @@ Instead of an integer, the string `"random"` can be passed to generate a random 
 `"warm-up-sweeps":` integer (20)  
 Number of warm-up sweeps.
 
-`"sweeps-per-measurement":` double (1.)  
+`"sweeps-per-measurement":` integer (1)  
 Number of sweeps per measurement.
 
 `"measurements-per-process-and-accumulator":` integer (100)  
@@ -409,20 +409,20 @@ Number of additional steps a walker does if all accumulators are busy.
 
 #### Example
 	
-	{
-    	"Monte-Carlo-integration": {
-        	"seed": 42,
-	        "warm-up-sweeps": 40,
-    	    "sweeps-per-measurement": 2.5,
-	        "measurements-per-process-and-accumulator": 200,
+    {
+        "Monte-Carlo-integration": {
+            "seed": 42,
+            "warm-up-sweeps": 40,
+            "sweeps-per-measurement": 4,
+            "measurements-per-process-and-accumulator": 200,
 
-    	    "threaded-solver": {
-    	    	"walkers": 3,
-    	    	"accumulators": 5,
-    	    	"additional-steps": 1
-	        }
-	    }
-	}
+            "threaded-solver": {
+                "walkers": 3,
+                "accumulators": 5,
+                "additional-steps": 1
+            }
+        }
+    }
 	
 	
 ## Monte Carlo solver parameters
