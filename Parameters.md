@@ -40,19 +40,19 @@ Write out the cluster Green's functions.
 
 #### Example
 
-	{
-    	"output": {
-	        "directory": "./T=0.5",
-	        "output-format": "HDF5",
-	        "filename-dca": "dca.hdf5",
-	        "filename-analysis": "analysis.hdf5",
-	        "filename-ed": "ed.hdf5",
-	        "filename-qmc": "qmc.hdf5",
-	        "filename-profiling": "profiling.json",
-	        "dump-lattice-self-energy": false,
-	        "dump-cluster-Greens-functions": true
-	    }
-	}
+    {
+        "output": {
+            "directory": "./T=0.5",
+            "output-format": "HDF5",
+            "filename-dca": "dca.hdf5",
+            "filename-analysis": "analysis.hdf5",
+            "filename-ed": "ed.hdf5",
+            "filename-qmc": "qmc.hdf5",
+            "filename-profiling": "profiling.json",
+            "dump-lattice-self-energy": false,
+            "dump-cluster-Greens-functions": true
+        }
+    }
 
 
 ## Physics parameters
@@ -76,14 +76,14 @@ Adjust chemical potential to obtain specified density.
 
 #### Example
 
-	{
-	    "physics": {
-	        "beta": 0.5,
-	        "density": 0.9,
-	        "chemical-potential": 0.,
-	        "adjust-chemical-potential": true
-	    }
-	}
+    {
+        "physics": {
+            "beta": 0.5,
+            "density": 0.9,
+            "chemical-potential": 0.,
+            "adjust-chemical-potential": true
+        }
+    }
 
 
 ## Model parameters
@@ -113,15 +113,15 @@ Nearest neighbor coulomb repulsion, same spins.
 
 #### Example
 
-	{
-    	"single-band-Hubbard-model": {
-        	"t": 1.,
-	        "t-prime": 0.5,
-	        "U": 8.,
-	        "V": 2.,
-	        "V-prime": 2.
-    	}
-	}
+    {
+        "single-band-Hubbard-model": {
+            "t": 1.,
+            "t-prime": 0.5,
+            "U": 8.,
+            "V": 2.,
+            "V-prime": 2.
+        }
+    }
 
 
 ### Bilayer Hubbard model
@@ -150,16 +150,16 @@ Coulomb repulsion between layers, same spins.
 
 #### Example
 
-	{
-	    "bilayer-Hubbard-model": {
-	        "t": 1.,
-	        "t-prime": 0.5,
-	        "t-perp": 0.2,
-	        "U": 8.,
-	        "V": 2.,
-	        "V-prime": 2.
-	    }
-	}
+    {
+        "bilayer-Hubbard-model": {
+            "t": 1.,
+            "t-prime": 0.5,
+            "t-perp": 0.2,
+            "U": 8.,
+            "V": 2.,
+            "V-prime": 2.
+        }
+    }
 
 
 ### Material model
@@ -176,12 +176,12 @@ Name of the CSV file containing values of the Coulomb repulsion *U<sub>ij</sub>*
 
 #### Example
 
-	{
-	    "material-model": {
-	        "t_ij-filename": "NiO_t_ij.txt",
-	        "U_ij-filename": "NiO_U_ij.txt"
-	    }
-	}
+    {
+        "material-model": {
+            "t_ij-filename": "NiO_t_ij.txt",
+            "U_ij-filename": "NiO_U_ij.txt"
+        }
+    }
 
 
 ## DCA parameters
@@ -252,32 +252,32 @@ Number of threads used in the HTS-solver.
 #### Example
 
     {
-    	"DCA": {
-	    	"initial-self-energy": "./T=0.5/dca.hdf5",
-	        "iterations": 3,
-	        "accuracy": 1.e-3,
-	        "self-energy-mixing-factor": 0.5,
-	        "interacting-orbitals": [0],
-	
+        "DCA": {
+            "initial-self-energy": "./T=0.5/dca.hdf5",
+            "iterations": 3,
+            "accuracy": 1.e-3,
+            "self-energy-mixing-factor": 0.5,
+            "interacting-orbitals": [0],
+
             "do-finite-size-QMC": false,
 
-	        "coarse-graining": {
-	        	"k-mesh-recursion": 3,
-	            "periods": 2,
-	            "quadrature-rule": 1,
-	            "threads": 8,
-	            "tail-frequencies": 10
-	        },
+            "coarse-graining": {
+                "k-mesh-recursion": 3,
+                "periods": 2,
+                "quadrature-rule": 1,
+                "threads": 8,
+                "tail-frequencies": 10
+            },
 
-	        "DCA+": {
-				"do-DCA+": true,
-				"deconvolution-iterations": 16,
-				"deconvolution-tolerance": 1.e-3,
-				"HTS-approximation": true,
-				"HTS-threads": 8
-	        }
-	    }
-	}
+            "DCA+": {
+                "do-DCA+": true,
+                "deconvolution-iterations": 16,
+                "deconvolution-tolerance": 1.e-3,
+                "HTS-approximation": true,
+                "HTS-threads": 8
+            }
+        }
+    }
 	
 
 ## Domains parameters
@@ -345,34 +345,34 @@ Small *positive* shift, used to shift the real frequencies &omega; away from the
 
 #### Example
 
-	{	
-		"domains": {
-			"real-space-grids": {
-		       "cluster": [[2, 0],
-	    	               [0, 2]],
-	    	   "sp-host": [[20, 20],
-		                   [20,-20]],
-		       "tp-host": [[8, 8],
-		                   [8,-8]]
-		    },
+    {	
+        "domains": {
+            "real-space-grids": {
+                "cluster": [[2, 0],
+                            [0, 2]],
+                "sp-host": [[20, 20],
+                            [20,-20]],
+                "tp-host": [[8, 8],
+                            [8,-8]]
+            },
 
-			"imaginary-time": {
-				"sp-time-intervals": 128,
-				"time-intervals-for-time-measurements": 128
-			},
-	
-			"imaginary-frequency": {
-				"sp-fermionic-frequencies": 256,
-				"HTS-bosonic-frequencies": 32,
-				"four-point-fermionic-frequencies": 16
-			},
+            "imaginary-time": {
+                "sp-time-intervals": 128,
+                "time-intervals-for-time-measurements": 128
+            },
 
-        	"real-frequency": {
-            	"min": -10,
-            	"max": 10,
-            	"frequencies": 128,
-            	"imaginary-damping": 0.01
-    	    }
+            "imaginary-frequency": {
+                "sp-fermionic-frequencies": 256,
+                "HTS-bosonic-frequencies": 32,
+                "four-point-fermionic-frequencies": 16
+            },
+
+            "real-frequency": {
+                "min": -10,
+                "max": 10,
+                "frequencies": 128,
+                "imaginary-damping": 0.01
+            }
         }
     }
 
@@ -480,13 +480,13 @@ while the fraction of segmenents shifts is
 
 #### Example
 
-	{
-	    "SS-CT-HYB": {
-	        "self-energy-tail-cutoff": 10,
-	        "steps-per-sweep": 0.6,
-	        "shifts-per-sweep": 0.4
-	    }
-	}
+    {
+        "SS-CT-HYB": {
+            "self-energy-tail-cutoff": 10,
+            "steps-per-sweep": 0.6,
+            "shifts-per-sweep": 0.4
+        }
+    }
 
 
 ## Four-point parameters
@@ -513,13 +513,14 @@ Transferred frequency &omega;.
 Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> = 2*n*&pi;/&beta;.
 
 #### Example
-	{
-		"four-point": {
-			"type": "PARTICLE_PARTICLE_UP_DOWN",
-			"momentum-transfer": [0., 0.],
-			"frequency-transfer": 0
-		}
-	}
+	
+    {
+        "four-point": {
+            "type": "PARTICLE_PARTICLE_UP_DOWN",
+            "momentum-transfer": [0., 0.],
+            "frequency-transfer": 0
+        }
+}
 		
 		
 ## Analysis parameters
@@ -546,14 +547,14 @@ For the projection use crystal-harmonic functions of lattice vectors **r** with 
 
 #### Example
 
-	{
-		"analysis": {
-	        "symmetrize-Gamma": true,
-			"Gamma-deconvolution-cut-off": 0.5,
-	        "project-onto-crystal-harmonics": true,
-	        "projection-cut-off-radius": 1.5
-	    }
-	}
+    {
+        "analysis": {
+            "symmetrize-Gamma": true,
+            "Gamma-deconvolution-cut-off": 0.5,
+            "project-onto-crystal-harmonics": true,
+            "projection-cut-off-radius": 1.5
+        }
+    }
 
 
 ## ED-solver parameters
@@ -567,11 +568,11 @@ Only keep energy eigenvalues *E* for which e<sup>-*&beta;E*</sup> > *eigenvalue-
 
 #### Example
 
-	{
-	    "ED": {
-	        "eigenvalue-cut-off": 1.e-6
-	    }
-	}
+    {
+        "ED": {
+            "eigenvalue-cut-off": 1.e-6
+        }
+    }
 
 
 ## Double-counting parameters
@@ -593,12 +594,12 @@ The value of the double-counting correction.
 
 #### Example
 
-	{
-	    "double-counting": {
-	        "method" : "constant-correction-without-U-correction",
-	        "correction" : 4.2
-	    }
-	}
+    {
+        "double-counting": {
+            "method" : "constant-correction-without-U-correction",
+            "correction" : 4.2
+        }
+    }
 
 			
 ### References
