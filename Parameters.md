@@ -520,7 +520,7 @@ Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> 
             "momentum-transfer": [0., 0.],
             "frequency-transfer": 0
         }
-}
+    }
 		
 		
 ## Analysis parameters
