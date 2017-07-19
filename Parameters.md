@@ -445,8 +445,8 @@ The CT-AUX solver is initialized with `"initial-configuration-size"` random **in
 `"initial-matrix-size":` integer (128)  
 Initial size of the CT-AUX matrices.
 
-`"submatrix-size":` integer (128)  
-Number of single spin-flip updates per Green's function update [4].
+`"max-submatrix-size":` integer (128)  
+Maximum number of single spin updates per submatrix update (see [4]).
 
 `"additional-time-measurements":` boolean (false)  
 Do additional time measurements.
@@ -458,7 +458,7 @@ Do additional time measurements.
             "expansion-parameter-K": 1.,
             "initial-configuration-size": 100,
             "initial-matrix-size": 128,
-            "submatrix-size": 64,
+            "max-submatrix-size": 64,
             "additional-time-measurements": true
         }
     }
