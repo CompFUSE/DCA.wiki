@@ -448,6 +448,14 @@ Initial size of the CT-AUX matrices.
 `"max-submatrix-size":` integer (128)  
 Maximum number of single spin updates per submatrix update (see [4]).
 
+`"neglect-Bennett-updates":` boolean (false)  
+Neglect the two types of Bennett updates:
+1. removal of an *interacting* spin that has already been proposed for removal,  
+2. removal of a *non-interacting* spin that has been proposed for insertion.  
+
+Turning this option on leads to a larger number of delayed spins (~`"max-submatrix-size"`) at the cost of a systematic error due to the violation of detailed balance.
+
+
 `"additional-time-measurements":` boolean (false)  
 Do additional time measurements.
 
@@ -458,7 +466,10 @@ Do additional time measurements.
             "expansion-parameter-K": 1.,
             "initial-configuration-size": 100,
             "initial-matrix-size": 128,
+
             "max-submatrix-size": 64,
+            "neglect-Bennett-updates": true,
+
             "additional-time-measurements": true
         }
     }
