@@ -453,7 +453,7 @@ Neglect the two types of Bennett updates:
 1. removal of an *interacting* spin that has already been proposed for removal,  
 2. removal of a *non-interacting* spin that has been proposed for insertion.  
 
-Turning this option on leads to a larger number of delayed spins (~`"max-submatrix-size"`) at the cost of a systematic error due to the violation of detailed balance.
+Turning on this option leads to a larger number of delayed spins (~`"max-submatrix-size"`) at the cost of a systematic error due to the violation of detailed balance.
 
 
 `"additional-time-measurements":` boolean (false)  
