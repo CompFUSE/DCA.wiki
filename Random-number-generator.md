@@ -1,8 +1,7 @@
 Monte Carlo integration relies on drawing random numbers. In the quantum Monte Carlo solvers of DCA++, we provide each walker with its own random number generator (RNG). There are different options for the type of the RNG. DCA++ features a [wrapper class](https://github.com/eth-cscs/DCA/wiki/Random-number-generator#wrapper-for-random-number-library-of-c11) for the [random number library of C++11](http://en.cppreference.com/w/cpp/numeric/random). Using the CMake variable <tt>DCA_RNG</tt> one can choose the underlying <tt>std</tt> random number engine:
 
-	std::ranlux48_base (default)
-	std::ranlux48
-	std::mt19937_64
+	std::mt19937_64 (default)
+	std::ranlux48	
 
 Alternatively, any other RNG that satisfies the specified [interface](https://github.com/eth-cscs/DCA/wiki/Random-number-generator#interface) can be plugged into DCA++. This is done by selecting the <tt>custom</tt> option of <tt>DCA_RNG</tt> and providing the class name (including namespaces) and the header file of the RNG, and the library, if required:
 
