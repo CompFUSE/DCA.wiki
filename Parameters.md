@@ -404,7 +404,7 @@ Additional parameters for threaded Monte Carlo solvers.
 Number of Monte Carlo walkers.  
 `"accumulators:"` integer (1)  
 Number of Monte Carlo accumulators.  
-`"additional-steps":` integer (0)  
+`"additional-steps":` integer (0) **DEPRECATED**  
 Number of additional steps a walker does if all accumulators are busy.
 
 #### Example
@@ -418,8 +418,7 @@ Number of additional steps a walker does if all accumulators are busy.
 
             "threaded-solver": {
                 "walkers": 3,
-                "accumulators": 5,
-                "additional-steps": 1
+                "accumulators": 5
             }
         }
     }
