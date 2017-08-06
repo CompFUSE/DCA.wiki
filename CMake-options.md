@@ -87,7 +87,7 @@ In some cases it is necessary to set the environment variable <tt>CUDA_LIB_PATH<
 | DCA_LATTICE                    | square             | Lattice type, options are: bilayer, square, triangular. |
 | DCA_POINT_GROUP                | D4                 | Point group symmetry, options are: C6, D4. |
 | DCA_MODEL                      | tight-binding      | Model type, options are: tight-binding. |
-| DCA_RNG                        | std::ranlux48_base | Random number generator, options are: std::ranlux48_base, std::ranlux48, std::mt19937_64, custom. <br> See [Random number generator](https://github.com/eth-cscs/DCA/wiki/Random-number-generator) for details. |
+| DCA_RNG                        | std::mt19937_64    | Random number generator, options are: std::mt19937_64, std::ranlux48, custom. <br> See [Random number generator](https://github.com/eth-cscs/DCA/wiki/Random-number-generator) for details. |
 | DCA_RNG_CLASS                  |                    | Class name including namespaces of the *custom* random number generator. |
 | DCA_RNG_HEADER                 |                    | Header file of the *custom* random number generator. |
 | DCA_RNG_LIBRARY                |                    | *Custom* random number generator library. |
