@@ -1,31 +1,41 @@
 ## Superconducting transition temperature _T<sub>c</sub>_
 
-The goal of this tutorial is to learn how to run a DCA calculation at the two-particle level and determine phase transition temperatures. More precisely, we will study superconductivity in the 2D Hubbard model.
+The goal of this tutorial is to learn how to run a DCA calculation at the two-particle level and determine phase transition temperatures from its output. We will study supercondictivity in the 2D single-band Hubbard model and use the DCA method to compute the superconducting transition temperature _T<sub>c</sub>_ for a 2x2 cluster.
 
-### Parameters
-* U = 6
-* d = 0.95
-* cluster = [[2, 0], [0, 2]]
-* T = [1.0, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
-* iters = 6
+Estimated runtime: 100 min (2.8 GHz Intel Core i7)
 
-Build the applications `main_dca` and `main_analysis` preferably in **Release** mode.
+1. Configure and build the applications `main_dca` and `main_analysis` with the following options:
 
-Create a work directory containing
-* the binaries `main_dca` and `main_analysis`
-* the cooldown script and the input templates
-* a batch script template
+        CMAKE_BUILD_TYPE = Release
+        DCA_CLUSTER_SOLVER = CT-AUX
+        DCA_LATTICE = square
+        DCA_POINT_GROUP = D4
+        DCA_MODEL = tight-binding
+        DCA_RNG = std::mt19937_64|std::ranlux48
 
-Prepare the input templates.
+    In order to speed up the calculation, enable MPI
 
-Prepare the cooldown script.
+        DCA_WITH_MPI = ON
 
-Prepare the batch script template.
+    and/or use the pthreaded Monte Carlo solver
 
-Run the cooldown script with the option `dca` which will generate directories with input files and a batch script for the dca runs. Tweak the batch script if necessary.
+        DCA_WITH_THREADED_SOLVER = ON
+        DCA_THREADING_LIBRARY = POSIX
 
-When the dca runs are finished, run the cooldown script with the option `analysis` which will generate a batch script with the analysis runs.
+2. Use the [cooldown script](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/cooldown.py) to generate directories, input files and batch scripts for the DCA calculation. Follow steps 1-5 in theses [instructions](https://github.com/eth-cscs/DCA/wiki/Running#cooldownpy).
 
-Use the python script compute_tc.py to determine the superconducting transition temperature.
+    In order to get meaningful results, the total number measurements should be at least 100k. All other simulation parameters (in `cooldown.py,`, `input_sp.json.in`, and `input_tp.json.in`) can remain unchanged.
+    
+3. Revise the generated batch scripts for the **dca** (`job.dca_*`) and **analysis** (`job.analysis_*`) jobs and adjust resources if necessary.
+
+4. Submit the **dca** batch script, `job.dca_*`.
+
+5. When all **dca** jobs are finished, submit the **analysis** batch script, `job.analysis_*`.
+
+
+6. When the **analysis** runs are finished, execute the python script [compute_tc.py]() in your work directory (containing the `T=...` directories) to determine the superconducting transition temperature
+
+        python compute_tc.py T=*
 
 See the provided reference data.
+![reference plot](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/eigval_vs_temp_reference.pdf)
