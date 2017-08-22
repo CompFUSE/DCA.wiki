@@ -8,7 +8,7 @@ Building DCA++ requires a set of tools and libraries:
 
 * [HDF5](https://support.hdfgroup.org/HDF5) with the C++ interface (tested: 1.8.13 and 1.10)
 
-* [FFTW3](http://www.fftw.org) **OR** an FFT library with the FFTW3 interface (e.g. Intel MKL)  
+* [FFTW3](http://www.fftw.org) **or** an FFT library with the FFTW3 interface (e.g. Intel MKL)  
 
 * [BLAS](http://www.netlib.org/blas/) and [LAPACK](http://www.netlib.org/lapack/)
 
@@ -20,9 +20,9 @@ Optional, but **recommended** are the following libraries:
 
 To enable the GPU support:
 
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0 and 8.0)
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0, 7.5 and 8.0)
 
-* [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.0.0 with CUDA 7.0 and 2.2.0 with CUDA 8.0)
+* [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.0.0 with CUDA 7.0 and 2.2.0 with CUDA 7.5 and 8.0)
 
 Further optional requirements:
 
