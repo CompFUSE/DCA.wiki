@@ -1,6 +1,6 @@
 All applications read simulation parameters, e.g. the DCA cluster, the temperature, or output filenames, from a JSON-formatted input file, in which parameters are thematically grouped and sub-grouped in JSON objects. This page provides descriptions of all input parameters including their type and default value using the format  
 
-`"name:"` type (default value)  
+`"name":` type (default value)  
 Description.  
 
 In addition, we provide a complete (including mutually exclusive groups) [sample input file]() [add link].
@@ -11,31 +11,31 @@ Defined in <tt>output_parameters.hpp</tt>.
 
 **Group** `"output":`
 
-`"directory:"` string ("./")  
+`"directory":` string ("./")  
 Directory to write the output to.
 
-`"output-format:"` string ("HDF5")  
+`"output-format":` string ("HDF5")  
 File format of the output files. Options are: "HDF5" | "JSON".
 
-`"filename-dca:"`: string ("dca.hdf5")  
+`"filename-dca":` string ("dca.hdf5")  
 Filename for the output of the application <tt>main_dca</tt>.
 
-`"filename-analysis:"`: string ("analysis.hdf5")  
+`"filename-analysis":` string ("analysis.hdf5")  
 Filename for the output of the application <tt>main_analysis</tt>.
 
-`"filename-ed:"`: string ("ed.hdf5")  
+`"filename-ed":` string ("ed.hdf5")  
 Filename for the ED output in the application <tt>cluster_solver_check</tt>.
 
-`"filename-qmc:"`: string ("qmc.hdf5")  
+`"filename-qmc":` string ("qmc.hdf5")  
 Filename for the QMC output in the application <tt>cluster_solver_check</tt>.
 
-`"filename-profiling:"` string ("profiling.json")  
+`"filename-profiling":` string ("profiling.json")  
 Filename for the profiling output. The file format is always JSON.
 
-`"dump-lattice-self-energy:"` boolean (false)  
+`"dump-lattice-self-energy":` boolean (false)  
 Write out the lattice self-energy in DCA<sup>+</sup>.
 
-`"dump-cluster-Greens-functions:"` boolean (false)  
+`"dump-cluster-Greens-functions":` boolean (false)  
 Write out the cluster Green's functions.
 
 #### Example
