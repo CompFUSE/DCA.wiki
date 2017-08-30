@@ -55,16 +55,22 @@ When all **dca** jobs are finished, submit/execute the **analysis** batch script
 
 ### 4. Determine Tc
 
-When the **analysis** jobs are finished, execute the python script [`compute_tc.py`](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/compute_tc.py) in your work directory (i.e. the directory that contains the `T=...` subdirectories) to determine the superconducting transition temperature:
+When the **analysis** jobs are finished, execute the python script [`compute_tc.py`](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/compute_tc.py) in your work directory (i.e. the directory that contains the `T=...` subdirectories) to determine the superconducting transition temperature T<sub>c</sub>:
 
     python compute_tc.py T=*  # Produces plot eigval_vs_temp.pdf.
 
-The plot below shows reference results for 100k and 100M measurements, respectively, with error bars obtained from 10 independent calculations.
+The resulting plot (see Fig. 1) shows the temperature dependence of the leading eigenvalue &lambda;<sub>d</sub> of the Bether-Salpeter equation. T<sub>c</sub> is the temperature where &lambda;<sub>d</sub>(T=T<sub>c</sub>) = 1.
     
-![reference plot Tc](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/eigval_vs_temp_reference.png)
+<table class="image">
+<caption align="bottom">Figure 1: Reference results for 100k and 100M measurements, respectively, with error bars obtained from 10 independent calculations.</caption>
+<tr><td><img src="https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/eigval_vs_temp_reference.png" alt="reference plot Tc"/></td></tr>
+</table>
 
 We can further analyze the results by looking, for example, at the momentum and frequency dependence of the eigenvector of the leading Bethe-Salpeter eigenvalue. This can be done by running the python script [`plot_eigenvector.py`](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/plot_eigenvector.py) on one of the HDF5 files produced by `main_analysis`:
 
     python plot_eigenvector.py T=0.08/analysis.hdf5  # Produces plot leading_eigenvector.pdf.
 
-![leading eigenvector](https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/leading_eigenvector.png)
+<table class="image">
+<caption align="bottom">Figure 2: Eigenvector &phi; of the leading Bethe-Salpeter eigenvalue shown as a function of Matsubara frequency &omega;<sub>n</sub> for the four different cluster momenta <b>K</b>.</caption>
+<tr><td><img src="https://github.com/eth-cscs/DCA/blob/doc/tutorials/tc/leading_eigenvector.png" alt="leading eigenvector"/></td></tr>
+</table>
