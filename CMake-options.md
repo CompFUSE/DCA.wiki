@@ -62,7 +62,8 @@ If MPI is enabled, <tt>CMAKE_CXX_COMPILER</tt> must be set to the MPI compiler w
 | DCA_WITH_TESTS_EXTENSIVE       | OFF                | Build DCA++'s extensive tests.         |
 | DCA_WITH_TESTS_PERFORMANCE     | OFF                | Build DCA++'s performance tests. (Only in **Release** mode.) |
 | TEST_RUNNER                    |                    | Command for executing (MPI) programs. Required if MPI is enabled or on systems that use a command for launching executables (e.g. <tt>aprun</tt> or <tt>srun</tt>). |
-| MPIEXEC_NUMPROC_FLAG           | -n               | Flag used by the command for executing MPI programs (<tt>TEST_RUNNER</tt>) to specify the number of processes. |
+| MPIEXEC_NUMPROC_FLAG           | -n               | Flag used by <tt>TEST_RUNNER</tt> to specify the number of processes. |
+| MPIEXEC_PREFLAGS               |                  | Flags to pass to <tt>TEST_RUNNER</tt> directly before the executable to run. |
 
 ### GPU
 
