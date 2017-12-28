@@ -41,7 +41,7 @@ Write out the cluster Green's functions.
 `"dump-Gamma-lattice":` boolean (false)  
 Write out the &Gamma; function of the BSE lattice solver.
 
-`"dump-chi_0-lattice":` boolean (false)  
+`"dump-chi-0-lattice":` boolean (false)  
 Write out the &chi;<sub>0</sub> function of the BSE lattice solver.
 
 #### Example
@@ -58,7 +58,7 @@ Write out the &chi;<sub>0</sub> function of the BSE lattice solver.
             "dump-lattice-self-energy": false,
             "dump-cluster-Greens-functions": true,
             "dump-Gamma-lattice": false,
-            "dump-chi_0-lattice": false
+            "dump-chi-0-lattice": false
         }
     }
 
