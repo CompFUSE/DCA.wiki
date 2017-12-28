@@ -296,17 +296,17 @@ Defined in <tt>domains_parameters.hpp</tt>.
 
 <br></br>
 **Subgroup** `"real-space-grids":`  
-`"cluster":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
+`"cluster":` array of arrays of integers (lattice basis, e.g. in 2D: [ [1, 0], [0, 1] ])  
 Real space DCA cluster.  
 Given as coordinates with respect to the lattice basis.  
 To choose a cluster of a given size, consult this [exhaustive list]() [add link] of 2D and 3D clusters.
 
-`"sp-host":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
+`"sp-host":` array of arrays of integers (lattice basis, e.g. in 2D: [ [1, 0], [0, 1] ])  
 Real space host grid for single-particle functions, also called *(sp-)lattice*.  
 In addition, it is used in the coarse-graining step of **both DCA and DCA<sup>+</sup>** as the grid for the free dispersion relation &epsilon;<sub>**k**</sub>.  
 Given as coordinates with respect to the lattice basis.
 
-`"tp-host":` array of arrays of integers (lattice basis, e.g. in 2D: \[[1, 0], [0, 1]\])  
+`"tp-host":` array of arrays of integers (lattice basis, e.g. in 2D: [ [1, 0], [0, 1] ])  
 Real space host grid for two-particle functions, also called *tp-lattice*. Only used in **DCA<sup>+</sup>**.  
 Given as coordinates with respect to the lattice basis.
 
