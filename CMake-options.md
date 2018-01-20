@@ -84,7 +84,7 @@ In some cases it is necessary to set the environment variable <tt>CUDA_LIB_PATH<
 |:-------------------------------|:-------------------|:---------------------------------------|
 | DCA_CLUSTER_SOLVER             | CT-AUX             | The cluster solver for the DCA<sup>(+)</sup> loop. Options are: CT-AUX, SS-CT-HYB. |
 | DCA_WITH_THREADED_SOLVER       | ON                 | Use multiple walker and accumulator threads in the cluster solver. |
-| DCA_THREADING_LIBRARY          | POSIX              | Threading library, options are: POSIX, None. |
+| DCA_THREADING_LIBRARY          | POSIX              | Threading library, options are: POSIX, STDTHREAD, NONE. |
 | DCA_LATTICE                    | square             | Lattice type, options are: bilayer, square, triangular. |
 | DCA_POINT_GROUP                | D4                 | Point group symmetry, options are: C6, D4. |
 | DCA_MODEL                      | tight-binding      | Model type, options are: tight-binding. |
