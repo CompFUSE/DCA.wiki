@@ -12,11 +12,7 @@ Building DCA++ requires a set of tools and libraries:
 
 * [BLAS](http://www.netlib.org/blas/) and [LAPACK](http://www.netlib.org/lapack/)
 
-Optional, but **recommended** are the following libraries:
-  
-* MPI
-
-* POSIX threads (Pthreads) 
+* MPI (if requested)
 
 To enable the GPU support:
 
