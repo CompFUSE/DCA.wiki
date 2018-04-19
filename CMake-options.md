@@ -94,8 +94,7 @@ In some cases it is necessary to set the environment variable <tt>CUDA_LIB_PATH<
 | DCA_PROFILER                   | None               | Profiler type, options are: None, Counting, PAPI. |
 | DCA_WITH_AUTOTUNING            | OFF                | Enable auto-tuning. Needs a profiler type other than 'None'. *(advanced)* |
 | DCA_WITH_GNUPLOT               | OFF                | Enable Gnuplot. |
-| DCA_WITH_REDUCED<br>_VERTEX_FUNCTION | ON               | Use reduced vertex function. *(advanced)* |
-| DCA_WITH_SINGLE_PRECISION<br>_MEASUREMENTS | OFF        | Measure in single precision. *(advanced)* |
+| DCA_WITH_SINGLE_PRECISION<br>_MEASUREMENTS | OFF        | Measure in single precision. |
 | DCA_WITH_SINGLE_PRECISION<br>_COARSEGRAINING | OFF      | Coarsegrain in single precision. *(advanced)* |
 | DCA_WITH_QMC_BIT               | OFF                | Enable QMC solver built-in tests. *(advanced)* |
 
