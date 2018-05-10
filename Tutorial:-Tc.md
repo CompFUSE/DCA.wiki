@@ -35,10 +35,9 @@ In order to speed up the calculation, enable MPI
 
     DCA_WITH_MPI = ON
 
-and/or use the pthreaded Monte Carlo solver
+and/or use the threaded Monte Carlo solver
 
     DCA_WITH_THREADED_SOLVER = ON
-    DCA_THREADING_LIBRARY = POSIX
 
 ### 2. Preparation of input files and batch scripts
 Use the [cooldown script](https://github.com/eth-cscs/DCA/blob/master/tools/cooldown/cooldown.py) to generate directories, input files and batch scripts for the DCA calculation. To do so, follow the steps 1-5 of the [instructions](https://github.com/eth-cscs/DCA/wiki/Running#cooldownpy) for the script.  
