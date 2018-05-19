@@ -1,6 +1,6 @@
 ## Superconducting transition temperature _T<sub>c</sub>_
 
-In this example calculation we study superconductivity in the 2D single-band Hubbard model. Putting the physics behind this fascinating phenomenon aside, we guide through the steps to obtain the superconducting transition temperature _T<sub>c</sub>_ for *U* = 6 and a filling of *d* = 0.95 using a 2x2 cluster and the standard DCA method.
+In this example calculation we study superconductivity in the 2D single-band Hubbard model. Putting the physics which leads to this fascinating phenomenon aside, we guide through the steps to obtain the superconducting transition temperature _T<sub>c</sub>_ for the case *U* = 6 and a filling of *d* = 0.95 using a 2x2 cluster and the standard DCA method. All relevant files can be found [here](https://github.com/eth-cscs/DCA/tree/master/tutorials/tc).
 
 ### Runtimes
 
@@ -9,15 +9,17 @@ In this example calculation we study superconductivity in the 2D single-band Hub
 * Intel Core i7 2.8 GHz
 * MPI enabled (8 tasks)
 * `"measurements-per-process-and-accumulator"`: 12500
+* T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
 * **100 min**
 
 *Piz Daint (multi-core)*:
 
 * Intel Xeon E5-2695 v4 @ 2.10GHz (18 cores), 2 sockets per compute node
-* MPI enabled: 100 nodes, 2 tasks per node
-* Pthreaded Monte Carlo solver: `"walkers": 14`, `"accumulators": 20`
-* `"measurements-per-process-and-accumulator"`: 2500
-* **24 min**
+* MPI enabled: 25 nodes, 2 tasks per node
+* Threaded Monte Carlo solver: `"walkers": 14`, `"accumulators": 20`
+* `"measurements-per-process-and-accumulator"`: 1000
+* T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.095, 0.09, 0.085, 0.08, 0.075, 0.07]
+* **9 min**
 
 
 ### 1. Configure and build the applications `main_dca` and `main_analysis`
@@ -40,9 +42,23 @@ and/or use the threaded Monte Carlo solver
     DCA_WITH_THREADED_SOLVER = ON
 
 ### 2. Preparation of input files and batch scripts
-Use the [cooldown script](https://github.com/eth-cscs/DCA/blob/master/tools/cooldown/cooldown.py) to generate directories, input files and batch scripts for the DCA calculation. To do so, follow the steps 1-5 of the [instructions](https://github.com/eth-cscs/DCA/wiki/Running#cooldownpy) for the script.  
+Use the [cooldown script](https://github.com/eth-cscs/DCA/blob/master/tools/cooldown/cooldown.py) to generate directories, input files and batch scripts for the DCA calculation. To do so, follow the steps 1-5 of the [instructions](https://github.com/eth-cscs/DCA/wiki/Running#cooldownpy) for the script. Set the following simulation parameters in the cooldown script:
 
-In order to get meaningful results, the **total number measurements** should be at least **100k**. All other simulation parameters (in `cooldown.py,`, `input_sp.json.in`, and `input_tp.json.in`) can remain unchanged.  
+    dca_plus = False
+    U = 6
+    d = 0.95
+    
+    Nc = 4
+    cluster_vec_1 = [2, 0]
+    cluster_vec_2 = [0, 2]
+    
+    iters_ht = 8
+    iters = 6
+    
+    temps = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]  # Or smaller steps.
+    T_analysis = 0.1
+
+We provide preconfigured input templates for the tutorial in the tutorial's directory: [<tt>input_sp.json.in</tt>](https://github.com/eth-cscs/DCA/blob/master/tutorials/tc/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/eth-cscs/DCA/blob/master/tutorials/tc/input_tp.json.in). Only the parameters `"measurements-per-process-and-accumulator"`, `"walkers"` and `"accumulators"` need to be adjusted according to system specifications and compute resources. In order to get meaningful results, the **total number measurements** (= #tasks x #accumulators x #measurements-per-process-and-accumulator) should be at least **100'000**.  
 
 Revise the generated batch scripts for the **dca** (`job.dca_*`) and **analysis** (`job.analysis_*`) jobs and adjust resources if necessary.
 
@@ -50,7 +66,7 @@ Revise the generated batch scripts for the **dca** (`job.dca_*`) and **analysis*
 
 Submit/execute the **dca** batch script, `job.dca_*`.
 
-When all **dca** jobs are finished, submit/execute the **analysis** batch script, `job.analysis_*`.
+When all **dca** jobs finished running, submit/execute the **analysis** batch script, `job.analysis_*`.
 
 ### 4. Determine Tc
 
@@ -61,7 +77,7 @@ When the **analysis** jobs are finished, execute the python script [`compute_tc.
 The resulting plot (see Fig. 1) shows the temperature dependence of the leading eigenvalue &lambda;<sub>d</sub> of the Bether-Salpeter equation. T<sub>c</sub> is the temperature where &lambda;<sub>d</sub>(T=T<sub>c</sub>) = 1.
     
 <table class="image">
-<caption align="bottom">Figure 1: Reference results for 100k and 100M measurements, respectively, with error bars obtained from 10 independent calculations.</caption>
+<caption align="bottom">Figure 1: Reference results for 100k and 10M measurements, respectively, with error bars obtained from 10 independent calculations.</caption>
 <tr><td><img src="https://github.com/eth-cscs/DCA/blob/master/tutorials/tc/eigval_vs_temp_reference.png" alt="reference plot Tc"/></td></tr>
 </table>
 
