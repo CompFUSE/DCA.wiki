@@ -9,3 +9,4 @@
 * [Running](https://github.com/eth-cscs/DCA/wiki/Running)
 * [Tutorials](https://github.com/eth-cscs/DCA/wiki/Tutorials)
     * [Superconducting transition temperature _T<sub>c</sub>_](https://github.com/eth-cscs/DCA/wiki/Tutorial:-Tc)
+* [References](https://github.com/eth-cscs/DCA/wiki/References)
