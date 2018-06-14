@@ -1,26 +1,4 @@
-## Parallelization
-
-MPI
-
-Pthreads
-
-Total number of measurements
-
-
-## Hybrid GPU-CPU systems
-
-TBA
-
-
-## Input files
-
-TBA
-
-
 ## Cooldown
-
-TBA
-
 
 ### <tt>cooldown.py</tt>
 We provide a [python script](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/cooldown.py) that generates **directories**, **input files** and **batch scripts** for a cooldown.
