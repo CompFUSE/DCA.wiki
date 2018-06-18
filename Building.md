@@ -71,10 +71,12 @@ We provide python scripts to run a [cooldown]() [add link] and for analyzing and
 	
 		$ make VERBOSE=1
 
+    The binaries of the applications `main_dca` and `main_analysis` are located in `build/applications/dca/` and `build/applications/analysis/`, respectively.
+
 
 5. If tests have been compiled, you can run them with:
 
 		$ make test
-Note that on hybrid systems, you have to set <tt>CRAY_CUDA_MPS</tt> (formerly <tt>CRAY_CUDA_PROXY</tt>) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
+        Note that on hybrid systems, you have to set <tt>CRAY_CUDA_MPS</tt> (formerly <tt>CRAY_CUDA_PROXY</tt>) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
 	
 		$ export CRAY_CUDA_MPS=1
