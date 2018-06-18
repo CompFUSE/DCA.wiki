@@ -27,6 +27,8 @@ In this example calculation we study superconductivity in the 2D single-band Hub
 Use the following options:
 
     CMAKE_BUILD_TYPE = Release
+    DCA_BUILD_ANALYSIS = ON
+    DCA_BUILD_DCA = ON
     DCA_CLUSTER_SOLVER = CT-AUX
     DCA_LATTICE = square
     DCA_POINT_GROUP = D4
