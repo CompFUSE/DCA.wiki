@@ -1,6 +1,6 @@
 ## Superconducting transition temperature _T<sub>c</sub>_
 
-In this example calculation we study superconductivity in the 2D single-band Hubbard model. Putting the physics which leads to this fascinating phenomenon aside, we guide through the steps to obtain the superconducting transition temperature _T<sub>c</sub>_ for the case *U* = 6 and a filling of *d* = 0.95 using a 2x2 cluster and the standard DCA method. All relevant files can be found [here](https://github.com/eth-cscs/DCA/tree/master/tutorials/tc).
+In this example calculation, we study superconductivity in the 2D single-band Hubbard model. Putting the physics that leads to this fascinating phenomenon aside, we guide through the steps to obtain the superconducting transition temperature _T<sub>c</sub>_ for the case *U* = 6 and a filling of *d* = 0.95 using a 2x2 cluster and the standard DCA method. All relevant files can be found [here](https://github.com/eth-cscs/DCA/tree/master/tutorials/tc).
 
 ### Runtimes
 
