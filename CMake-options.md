@@ -125,7 +125,7 @@ All examples assume the directory tree:
 			-DDCA_WITH_TESTS_EXTENSIVE=ON \
 			-DTEST_RUNNER=/opt/local/bin/mpirun-mpich-clang36
 
-3. **CSCS Piz Daint multicore (Cray XC40)**  
+3. **CSCS Piz Daint [Cray XC40 (multi-core)]**  
 Builds <tt>main_dca</tt> and <tt>main_analysis</tt> (default) with MPI enabled (default) and optimization flags. BLAS and LAPACK are automatically linked by the compiler wrapper <tt>CC</tt>. <tt>TEST_RUNNER</tt> is set to the system's command to launch applications, <tt>srun</tt>.
 			
 		$ cmake ../dca_source/ \
@@ -134,7 +134,7 @@ Builds <tt>main_dca</tt> and <tt>main_analysis</tt> (default) with MPI enabled (
 			-DTEST_RUNNER=srun
 
 
-4. **CSCS Piz Daint GPU (Cray XC50)**  
+4. **CSCS Piz Daint [Cray XC50 (hybrid CPU-GPU)]**  
 Builds <tt>main_dca</tt> and <tt>main_analysis</tt> (default) with MPI (default) and GPU support enabled and optimization flags. The path to the CUDA toolkit is set and the directory to the MAGMA installation directory speficied (MAGMA is assumed to be installed with EasyBuild). BLAS and LAPACK are automatically linked by the compiler wrapper <tt>CC</tt>. <tt>TEST_RUNNER</tt> is set to the system's command to launch applications, <tt>srun</tt>.
 			
 		$ cmake ../dca_source/ \
@@ -145,7 +145,7 @@ Builds <tt>main_dca</tt> and <tt>main_analysis</tt> (default) with MPI (default)
 			-DCUDA_TOOLKIT_ROOT_DIR=/opt/nvidia/cudatoolkit8.0/8.0.44_GA_2.2.7_g4a6c213-2.1 \
 			-DMAGMA_DIR=$EBROOTMAGMA
 			
-4. **ORNL Titan (Cray XK7)**  
+4. **ORNL Titan [Cray XK7 (hybrid CPU-GPU)]**  
 Builds <tt>main_dca</tt> and <tt>main_analysis</tt> (default) with MPI (default) and GPU support enabled and optimization flags. The GPU architecture to build for is set (<tt>sm_35</tt>) and the MAGMA installation directory specified (MAGMA is assumed to be installed with EasyBuild). BLAS and LAPACK are automatically linked by the compiler wrapper <tt>CC</tt>. <tt>TEST_RUNNER</tt> is set to the system's command to launch applications, <tt>aprun</tt>.
 			
 		$ cmake ../dca_source/ \
