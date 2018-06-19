@@ -10,7 +10,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 * MPI enabled (8 tasks)
 * `"measurements-per-process-and-accumulator"`: 12500
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
-* **120 min**
+* **~110 min**
 
 *Piz Daint (multi-core)*:
 
@@ -19,7 +19,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 * Threaded Monte Carlo solver: `"walkers": 14`, `"accumulators": 20`
 * `"measurements-per-process-and-accumulator"`: 1000
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.095, 0.09, 0.085, 0.08, 0.075, 0.07]
-* **9 min**
+* **~9 min**
 
 
 ### 1. Configure and build the applications `main_dca` and `main_analysis`
