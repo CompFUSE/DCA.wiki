@@ -6,7 +6,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 
 *MacBook Pro*:
 
-* Intel Core i7 2.8 GHz
+* Intel Core i7 @ 2.8 GHz
 * MPI enabled (8 tasks)
 * `"measurements-per-process-and-accumulator"`: 12500
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
