@@ -12,7 +12,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
 * **~110 min**
 
-*Piz Daint (multi-core)*:
+*Piz Daint (Cray XC40)*:
 
 * Intel Xeon E5-2695 v4 @ 2.10GHz (18 cores), 2 sockets per compute node
 * MPI enabled: 25 nodes, 2 tasks per node
