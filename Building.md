@@ -59,7 +59,7 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 
 		$ CXX=/opt/local/bin/clang++-mp-3.6 cmake ...
 
-4. Compile the applications and tests (if enabled):
+4. Compile the applications and tests, if enabled:
 
 		$ make
 	
