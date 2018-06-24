@@ -31,8 +31,8 @@ Use the following options:
     DCA_BUILD_DCA = ON
     DCA_CLUSTER_SOLVER = CT-AUX
     DCA_LATTICE = square
-    DCA_POINT_GROUP = D4
     DCA_MODEL = tight-binding
+    DCA_POINT_GROUP = D4
     DCA_RNG = std::mt19937_64  # or std::ranlux48
 
 In order to speed up the calculation, enable MPI
