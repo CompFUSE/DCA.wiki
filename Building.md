@@ -26,7 +26,7 @@ Further optional requirements:
 	We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems. Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
 
 * [Python](https://www.python.org), [NumPy](http://www.numpy.org), [SciPy](http://www.scipy.org), [Matplotlib](http://matplotlib.org), [h5py](http://www.h5py.org)  
-We provide python scripts to run a [cooldown]() [add link] and for analyzing and plotting simulation results.
+We provide python scripts to prepare input files and job scripts to do a cooldown (see [Running](https://github.com/eth-cscs/DCA/wiki/Running)) and for analyzing and plotting simulation results.
 
 
 ## Building steps
