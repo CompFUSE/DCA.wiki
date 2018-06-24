@@ -23,7 +23,8 @@ To enable the GPU support:
 Further optional requirements:
 
 * [EasyBuild](https://hpcugent.github.io/easybuild)  
-	We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems. Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
+We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems.
+Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
 
 * [Python](https://www.python.org), [NumPy](http://www.numpy.org), [SciPy](http://www.scipy.org), [Matplotlib](http://matplotlib.org), [h5py](http://www.h5py.org)  
 We provide python scripts to prepare input files and job scripts to do a cooldown (see [Running](https://github.com/eth-cscs/DCA/wiki/Running)) and for analyzing and plotting simulation results.
@@ -33,51 +34,54 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 
 1. Clone the [DCA++ repository](https://github.com/eth-cscs/DCA) to obtain the latest version of the master branch:
 
-		$ git clone git@github.com:eth-cscs/DCA.git dca_source
+        $ git clone git@github.com:eth-cscs/DCA.git dca_source
 
-	Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/DCA/releases).
+    Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/DCA/releases).
 
 2. Create a clean build directory and change to it:
 
-		$ mkdir build && cd build
+        $ mkdir build && cd build
 
     The directory tree should now look like:
 
-		|____build (current working directory)
-		|____dca_source
+        |____build (current working directory)
+        |____dca_source
 		
     Note that *in-source builds* are not allowed.
 
 
 3. Use CMake to configure the build and generate the build files:
 		
-		$ cmake ../dca_source -D<variable1>=<value1> -D<variable2>=<value2> ...
+        $ cmake ../dca_source -D<variable1>=<value1> -D<variable2>=<value2> ...
 
-    The `cmake` command needs to be followed by the path to the source (here `../dca_source`) and can be supplemented by a list of [options](https://github.com/eth-cscs/DCA/wiki/CMake-options) using the `-D` flag. Depending on the system built on, some of these options are required.
+    The `cmake` command needs to be followed by the path to the source (here `../dca_source`) and can be supplemented by a list of [options](https://github.com/eth-cscs/DCA/wiki/CMake-options) using the `-D` flag.
+    Depending on the system built on, some of these options are required.
 
-    When CMake is run the first time, it automatically detects the C++ compiler and stores it in the variable `CMAKE_CXX_COMPILER`. Note that the compiler cannot be changed later. If you want to use a specific compiler (e.g. an MPI compiler wrapper), you can set it (in a clean build directory) with:
+    When CMake is run the first time, it automatically detects the C++ compiler and stores it in the variable `CMAKE_CXX_COMPILER`.
+    Note that the compiler cannot be changed later.
+    If you want to use a specific compiler (e.g. an MPI compiler wrapper), you can set it (in a clean build directory) with:
 
-		$ CXX=/opt/local/bin/clang++-mp-3.6 cmake ...
+        $ CXX=/opt/local/bin/clang++-mp-3.6 cmake ...
 
 4. Compile the applications and tests, if enabled:
 
-		$ make
+        $ make
 	
     On multi-core machines, you can use make's `-j` option to parallelize the compilation and reduce the compilation time:
 	
-		$ make -j <number-of-cores>
+        $ make -j <number-of-cores>
 
     If you want to see the full compiler and linker commands, add the verbose option:
 	
-		$ make VERBOSE=1
+        $ make VERBOSE=1
 
     The binaries of the applications `main_dca` and `main_analysis` are located in `build/applications/dca/` and `build/applications/analysis/`, respectively.
 
 
 5. If tests have been compiled, you can run them with:
 
-		$ make test
+        $ make test
 
     Note that on hybrid systems, you have to set `CRAY_CUDA_MPS` (formerly `CRAY_CUDA_PROXY`) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
 	
-		$ export CRAY_CUDA_MPS=1
+        $ export CRAY_CUDA_MPS=1
