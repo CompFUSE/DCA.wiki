@@ -82,6 +82,6 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 
         $ make test
 
-    Note that on hybrid systems, you have to set `CRAY_CUDA_MPS` (formerly `CRAY_CUDA_PROXY`) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
+    Note that on hybrid CPU-GPU systems, you have to set `CRAY_CUDA_MPS` (formerly `CRAY_CUDA_PROXY`) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
 	
         $ export CRAY_CUDA_MPS=1
