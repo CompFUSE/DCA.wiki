@@ -67,7 +67,7 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 
         $ make
 	
-    On multi-core machines, you can use make's `-j` option to parallelize the compilation and reduce the compilation time:
+    On multi-core machines, you can use the `-j` option of the `make` command to parallelize the compilation and reduce the compilation time:
 	
         $ make -j <number-of-cores>
 
