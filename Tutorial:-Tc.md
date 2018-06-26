@@ -24,7 +24,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 
 ### 1. Configure and build the applications `main_dca` and `main_analysis`
 
-Use the following options:
+Use the following CMake options:
 
     CMAKE_BUILD_TYPE = Release
     DCA_BUILD_ANALYSIS = ON
