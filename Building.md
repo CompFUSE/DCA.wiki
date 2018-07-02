@@ -34,7 +34,7 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 
 1. Clone the [DCA++ repository](https://github.com/eth-cscs/DCA) to obtain the latest version of the master branch:
 
-        $ git clone git@github.com:eth-cscs/DCA.git dca_source
+        $ git clone https://github.com/eth-cscs/DCA.git dca_source
 
     Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/DCA/releases).
 
