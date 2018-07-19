@@ -27,16 +27,16 @@ We maintain a set of easyconfig files to build DCA++'s dependencies on Cray syst
 Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
 
 * [Python](https://www.python.org), [NumPy](http://www.numpy.org), [SciPy](http://www.scipy.org), [Matplotlib](http://matplotlib.org), [h5py](http://www.h5py.org)  
-We provide python scripts to prepare input files and job scripts to do a cooldown (see [Running](https://github.com/eth-cscs/DCA/wiki/Running)) and for analyzing and plotting simulation results.
+We provide python scripts to prepare input files and job scripts to do a cooldown (see [Running](https://github.com/CompFUSE/DCA/wiki/Running)) and for analyzing and plotting simulation results.
 
 
 ## Building steps
 
-1. Clone the [DCA++ repository](https://github.com/eth-cscs/DCA) to obtain the latest version of the master branch:
+1. Clone the [DCA++ repository](https://github.com/CompFUSE/DCA) to obtain the latest version of the master branch:
 
-        $ git clone https://github.com/eth-cscs/DCA.git dca_source
+        $ git clone https://github.com/CompFUSE/DCA.git dca_source
 
-    Alternatively, you can download a specific version from the [releases](https://github.com/eth-cscs/DCA/releases).
+    Alternatively, you can download a specific version from the [releases](https://github.com/CompFUSE/DCA/releases).
 
 2. Create a clean build directory and change to it:
 
@@ -54,7 +54,7 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 		
         $ cmake ../dca_source -D<variable1>=<value1> -D<variable2>=<value2> ...
 
-    The `cmake` command needs to be followed by the path to the source (here `../dca_source`) and can be supplemented by a list of [options](https://github.com/eth-cscs/DCA/wiki/CMake-options) using the `-D` flag.
+    The `cmake` command needs to be followed by the path to the source (here `../dca_source`) and can be supplemented by a list of [options](https://github.com/CompFUSE/DCA/wiki/CMake-options) using the `-D` flag.
     Depending on the system built on, some of these options are required.
 
     When CMake is run the first time, it automatically detects the C++ compiler and stores it in the variable `CMAKE_CXX_COMPILER`.

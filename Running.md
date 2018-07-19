@@ -1,14 +1,14 @@
 ## Cooldown
 
 ### <tt>cooldown.py</tt>
-We provide a [python script](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/cooldown.py) that generates **directories**, **input files** and **batch scripts** for a cooldown.
+We provide a [python script](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/cooldown.py) that generates **directories**, **input files** and **batch scripts** for a cooldown.
 By default, this script and the provided template input files are configured for DCA<sup>(+)</sup> calculations of the **2D single-band Hubbard model** with on-site Coulomb interaction *U* and fixed density *d*.
 
 ##### Usage
 
 1. Create a **work directory** that contains
-    * the script [<tt>cooldown.py</tt>](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/cooldown.py),
-    * the input templates [<tt>input_sp.json.in</tt>](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/input_tp.json.in),
+    * the script [<tt>cooldown.py</tt>](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/cooldown.py),
+    * the input templates [<tt>input_sp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/input_tp.json.in),
     * and the binaries <tt>main\_dca</tt> and <tt>main\_analysis</tt>.
 
 2. Configure <tt>input\_sp.json.in</tt> and <tt>input\_tp.json.in</tt>:
@@ -24,7 +24,7 @@ In addition, the following placeholders can be used to specify, for example, the
     * `DENS`: value of the density *d*
     * `SIZE`: DCA cluster size
 
-    We proivde batch script examples for SLURM ([GPU](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/daint_gpu/job_daint_gpu.slm), [multi-core](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/daint_mc/job_daint_mc.slm)), [PBS](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/titan/job_titan.pbs) and [local machines](https://github.com/eth-cscs/DCA/blob/doc/tools/cooldown/local/job_local.sh).
+    We proivde batch script examples for SLURM ([GPU](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/daint_gpu/job_daint_gpu.slm), [multi-core](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/daint_mc/job_daint_mc.slm)), [PBS](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/titan/job_titan.pbs) and [local machines](https://github.com/CompFUSE/DCA/blob/doc/tools/cooldown/local/job_local.sh).
 
 4. Configure the **EDIT**-block of <tt>cooldown.py</tt>:
     * `batch_tmpl`: Filename (including path) of your batch script template.

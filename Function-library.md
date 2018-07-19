@@ -1,7 +1,7 @@
-The need of a suitable data structure for efficient storage and easy manipulation of objects like Hamiltonians, Green's functions, or self-energies led to the development of DCA++'s [function library](https://github.com/eth-cscs/DCA/tree/master/include/dca/function). Its applicability, however, goes beyond the mentioned physical quantities, as the library allows to work with any *function* defined on a physical space or an arbitray indexable domain. The main component is the [<tt>function</tt>](https://github.com/eth-cscs/DCA/wiki/Function-library#dcafuncfunction) class, that, like a mathematical function, assigns a value/object of the target space to each element of its [domain](https://github.com/eth-cscs/DCA/wiki/Function-library#domains).  
-The purpose of this page is to give a basic introduction to the function library and provide the knowledge that is required to post process the [output of a DCA++ calculation](https://github.com/eth-cscs/DCA/wiki/Output-(HDF5)). For more examples we refer to the function library's [unit tests](https://github.com/eth-cscs/DCA/tree/master/test/unit/function).
+The need of a suitable data structure for efficient storage and easy manipulation of objects like Hamiltonians, Green's functions, or self-energies led to the development of DCA++'s [function library](https://github.com/CompFUSE/DCA/tree/master/include/dca/function). Its applicability, however, goes beyond the mentioned physical quantities, as the library allows to work with any *function* defined on a physical space or an arbitray indexable domain. The main component is the [<tt>function</tt>](https://github.com/CompFUSE/DCA/wiki/Function-library#dcafuncfunction) class, that, like a mathematical function, assigns a value/object of the target space to each element of its [domain](https://github.com/CompFUSE/DCA/wiki/Function-library#domains).  
+The purpose of this page is to give a basic introduction to the function library and provide the knowledge that is required to post process the [output of a DCA++ calculation](https://github.com/CompFUSE/DCA/wiki/Output-(HDF5)). For more examples we refer to the function library's [unit tests](https://github.com/CompFUSE/DCA/tree/master/test/unit/function).
 
-Elements of the function library (except for the [physics domains](https://github.com/eth-cscs/DCA/wiki/Function-library#physics-domains)) are declared in the namespace <tt>dca::func</tt>.
+Elements of the function library (except for the [physics domains](https://github.com/CompFUSE/DCA/wiki/Function-library#physics-domains)) are declared in the namespace <tt>dca::func</tt>.
 
 ## Domains
 
@@ -26,22 +26,22 @@ In addition, some domains provide a <tt>write</tt> method to write out the domai
 	template <typename Writer>
 	static void write(Writer& writer);
 
-**Example:** [Imaginary time domain](https://github.com/eth-cscs/DCA/blob/master/include/dca/phys/domains/time_and_frequency/time_domain.hpp)
+**Example:** [Imaginary time domain](https://github.com/CompFUSE/DCA/blob/master/include/dca/phys/domains/time_and_frequency/time_domain.hpp)
 
 ### Physics domains
 
-[Physics domains](https://github.com/eth-cscs/DCA/tree/master/include/dca/phys/domains) contain various predefined domain classes. On the one hand, they implement real and momentum space grids (e.g. the DCA cluster), and discrete or discretized physical spaces (e.g. Matsubara freqency or imaginary time). On the other hand, they are built for a number of enumerable objects (e.g. electron spin, DCA iteration), which allows to define functions on them.
+[Physics domains](https://github.com/CompFUSE/DCA/tree/master/include/dca/phys/domains) contain various predefined domain classes. On the one hand, they implement real and momentum space grids (e.g. the DCA cluster), and discrete or discretized physical spaces (e.g. Matsubara freqency or imaginary time). On the other hand, they are built for a number of enumerable objects (e.g. electron spin, DCA iteration), which allows to define functions on them.
 The code provides the following (physics) domains, that are declared in the namespace <tt>dca::phys::domains</tt>:
 
 | Class name | Physical space |
 |------------|-------------|
-| [time_domain](https://github.com/eth-cscs/DCA/blob/master/include/dca/phys/domains/time_and_frequency/time_domain.hpp) | Imaginary time domain [-&beta;,&beta;] |
+| [time_domain](https://github.com/CompFUSE/DCA/blob/master/include/dca/phys/domains/time_and_frequency/time_domain.hpp) | Imaginary time domain [-&beta;,&beta;] |
 | TBC | ... |
 
 
 ### <tt>dca::func::dmn</tt>
 
-Defined in header [<tt>dmn.hpp</tt>](https://github.com/eth-cscs/DCA/blob/master/include/dca/function/domains/dmn.hpp):
+Defined in header [<tt>dmn.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/function/domains/dmn.hpp):
 
 	template <int size, class element_t = int>
 	class dmn;
@@ -56,7 +56,7 @@ The class allows to create custom domains, that can be used with the function cl
 
 ### <tt>dca::func::dmn_variadic</tt>
 
-Defined in header [<tt>dmn_variadic.hpp</tt>](https://github.com/eth-cscs/DCA/blob/master/include/dca/function/domains/dmn_variadic.hpp):
+Defined in header [<tt>dmn_variadic.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/function/domains/dmn_variadic.hpp):
 
 	template <typename... domain_list>
 	class dmn_variadic : public domain;
@@ -73,7 +73,7 @@ The cluster self-energy in DCA has two band and two spin indices, and is a funct
 
 **TODO:** Extend.
 
-Defined in header [<tt>function.hpp</tt>](https://github.com/eth-cscs/DCA/blob/master/include/dca/function/function.hpp):
+Defined in header [<tt>function.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/function/function.hpp):
 	
 	template <typename scalartype, class domain>
 	class function;

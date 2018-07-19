@@ -1,9 +1,9 @@
-Monte Carlo integration relies on drawing random numbers. In the quantum Monte Carlo solvers of DCA++, we provide each walker with its own random number generator (RNG). There are different options for the type of the RNG. DCA++ features a [wrapper class](https://github.com/eth-cscs/DCA/wiki/Random-number-generator#wrapper-for-random-number-library-of-c11) for the [random number library of C++11](http://en.cppreference.com/w/cpp/numeric/random). Using the CMake variable <tt>DCA_RNG</tt> one can choose the underlying <tt>std</tt> random number engine:
+Monte Carlo integration relies on drawing random numbers. In the quantum Monte Carlo solvers of DCA++, we provide each walker with its own random number generator (RNG). There are different options for the type of the RNG. DCA++ features a [wrapper class](https://github.com/CompFUSE/DCA/wiki/Random-number-generator#wrapper-for-random-number-library-of-c11) for the [random number library of C++11](http://en.cppreference.com/w/cpp/numeric/random). Using the CMake variable <tt>DCA_RNG</tt> one can choose the underlying <tt>std</tt> random number engine:
 
 	std::mt19937_64 (default)
 	std::ranlux48	
 
-Alternatively, any other RNG that satisfies the specified [interface](https://github.com/eth-cscs/DCA/wiki/Random-number-generator#interface) can be plugged into DCA++. This is done by selecting the <tt>custom</tt> option of <tt>DCA_RNG</tt> and providing the class name (including namespaces) and the header file of the RNG, and the library, if required:
+Alternatively, any other RNG that satisfies the specified [interface](https://github.com/CompFUSE/DCA/wiki/Random-number-generator#interface) can be plugged into DCA++. This is done by selecting the <tt>custom</tt> option of <tt>DCA_RNG</tt> and providing the class name (including namespaces) and the header file of the RNG, and the library, if required:
 
 	$ cmake ../dca_source \
 		-DDCA_RNG=custom \
@@ -23,7 +23,7 @@ Alternatively, any other RNG that satisfies the specified [interface](https://gi
 
 ### Seeding
 
-In order to sample uncorrelated configurations in the Markov Chain Monte Carlo procedure, it is important that the RNG of each walker is uniquely seeded. For this purpose, we provide the following utility functions declared in the header [random_utils.hpp](https://github.com/eth-cscs/DCA/blob/master/include/dca/math/random/random_utils.hpp), that we recommend to use in the constructor of the RNG (see [std_random_wrapper.hpp](https://github.com/eth-cscs/DCA/blob/master/include/dca/math/random/std_random_wrapper.hpp)).
+In order to sample uncorrelated configurations in the Markov Chain Monte Carlo procedure, it is important that the RNG of each walker is uniquely seeded. For this purpose, we provide the following utility functions declared in the header [random_utils.hpp](https://github.com/CompFUSE/DCA/blob/master/include/dca/math/random/random_utils.hpp), that we recommend to use in the constructor of the RNG (see [std_random_wrapper.hpp](https://github.com/CompFUSE/DCA/blob/master/include/dca/math/random/std_random_wrapper.hpp)).
 
 <tt>getGlobalId</tt> computes a **unique** global ID from the <tt>local_id</tt> (= ID within the process) and the <tt>process_id</tt>, where <tt>num_procs</tt> is the total number of processes:
 
@@ -50,7 +50,7 @@ To prevent undesired correlations, RNGs should be non-copyable. However, to stor
 
 
 ## Wrapper for random number library of C++11
-Defined in header [<tt>std_random_wrapper.hpp</tt>](https://github.com/eth-cscs/DCA/blob/master/include/dca/math/random/std_random_wrapper.hpp).  
+Defined in header [<tt>std_random_wrapper.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/math/random/std_random_wrapper.hpp).  
 The wrapper class for the [random number library of C++11](http://en.cppreference.com/w/cpp/numeric/random) is templated on the type of the random number engine:
 	
 	template <typename Engine>

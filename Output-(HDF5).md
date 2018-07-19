@@ -2,7 +2,7 @@ HDF5 is the recommended file format for writing and storing DCA++'s output. As i
 
 ## <tt>show_hdf5.py</tt>
 
-The python script [<tt>show_hdf5.py</tt>](https://github.com/eth-cscs/DCA/blob/doc/tools/python_scripts/show_hdf5.py) provides a first overview of the content stored in an HDF5 file. Running it on a typical output file from a <tt>main\_dca</tt> run, called <tt>dca\_sp.hdf5</tt> in the example, produces the following list (<tt>[...]</tt> indicates omissions):
+The python script [<tt>show_hdf5.py</tt>](https://github.com/CompFUSE/DCA/blob/doc/tools/python_scripts/show_hdf5.py) provides a first overview of the content stored in an HDF5 file. Running it on a typical output file from a <tt>main\_dca</tt> run, called <tt>dca\_sp.hdf5</tt> in the example, produces the following list (<tt>[...]</tt> indicates omissions):
 
     $ python show_hdf5.py dca_sp.hdf5
 	
@@ -55,11 +55,11 @@ The python script [<tt>show_hdf5.py</tt>](https://github.com/eth-cscs/DCA/blob/d
 
 ## Reading and plotting a <tt>dca::func::function</tt>
 
-The most relevant data sets in a DCA++ output file correspond to objects stored as [<tt>dca::func::functions</tt>](https://github.com/eth-cscs/DCA/wiki/Function-library) and the **domains** they are defined on. These data sets can easily be loaded into **NumPy** arrays in order to further analyze and plot the functions.
+The most relevant data sets in a DCA++ output file correspond to objects stored as [<tt>dca::func::functions</tt>](https://github.com/CompFUSE/DCA/wiki/Function-library) and the **domains** they are defined on. These data sets can easily be loaded into **NumPy** arrays in order to further analyze and plot the functions.
 
 ####Example
 
-This C++ code snippet defines the cluster self-energy &Sigma;<sub>c</sub> (see [<tt>dca_data.hpp</tt>](https://github.com/eth-cscs/DCA/blob/master/include/dca/phys/dca_data/dca_data.hpp)):
+This C++ code snippet defines the cluster self-energy &Sigma;<sub>c</sub> (see [<tt>dca_data.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/phys/dca_data/dca_data.hpp)):
 
     using namespace dca::phys;
 
