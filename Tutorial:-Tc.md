@@ -60,7 +60,7 @@ Use the [cooldown script](https://github.com/CompFUSE/DCA/blob/master/tools/cool
     temps = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]  # Or smaller steps.
     T_analysis = 0.1
 
-We provide preconfigured input templates specific for this tutorial in the tutorial's directory: [<tt>input_sp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_tp.json.in). Only the parameters `"measurements-per-process-and-accumulator"`, `"walkers"` and `"accumulators"` need to be adjusted according to system specifications and compute resources. In order to get meaningful results, the **total number measurements** (= #tasks x #accumulators x #measurements-per-process-and-accumulator) should be at least **100'000**.  
+We provide preconfigured input templates specific for this tutorial in the tutorial's directory: [<tt>input_sp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_tp.json.in). Only the parameters `"measurements-per-process-and-accumulator"`, `"walkers"` and `"accumulators"` need to be adjusted according to system specifications and compute resources. In order to get meaningful results, the **total number measurements** (= #tasks x #accumulators x #measurements-per-process-and-accumulator) should be at least **100 000**.  
 
 Revise the generated batch scripts for the **dca** (`job.dca_*`) and **analysis** (`job.analysis_*`) jobs and adjust resources, if necessary.
 
