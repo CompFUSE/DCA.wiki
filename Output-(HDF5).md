@@ -57,7 +57,7 @@ The python script [<tt>show_hdf5.py</tt>](https://github.com/CompFUSE/DCA/blob/m
 
 The most relevant data sets in a DCA++ output file correspond to objects stored as [<tt>dca::func::functions</tt>](https://github.com/CompFUSE/DCA/wiki/Function-library) and the **domains** they are defined on. These data sets can easily be loaded into **NumPy** arrays in order to further analyze and plot the functions.
 
-####Example
+#### Example
 
 This C++ code snippet defines the cluster self-energy &Sigma;<sub>c</sub> (see [<tt>dca_data.hpp</tt>](https://github.com/CompFUSE/DCA/blob/master/include/dca/phys/dca_data/dca_data.hpp)):
 
