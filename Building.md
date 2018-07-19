@@ -22,7 +22,7 @@ To enable the GPU support:
 
 Further optional requirements:
 
-* [EasyBuild](https://hpcugent.github.io/easybuild)  
+* [EasyBuild](http://easybuilders.github.io/easybuild/)  
 We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems.
 Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
 
