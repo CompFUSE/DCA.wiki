@@ -2,7 +2,7 @@ HDF5 is the recommended file format for writing and storing DCA++'s output. As i
 
 ## <tt>show_hdf5.py</tt>
 
-The python script [<tt>show_hdf5.py</tt>](https://github.com/CompFUSE/DCA/blob/doc/tools/python_scripts/show_hdf5.py) provides a first overview of the content stored in an HDF5 file. Running it on a typical output file from a <tt>main\_dca</tt> run, called <tt>dca\_sp.hdf5</tt> in the example, produces the following list (<tt>[...]</tt> indicates omissions):
+The python script [<tt>show_hdf5.py</tt>](https://github.com/CompFUSE/DCA/blob/master/tools/python_scripts/show_hdf5.py) provides a first overview of the content stored in an HDF5 file. Running it on a typical output file from a <tt>main\_dca</tt> run, called <tt>dca\_sp.hdf5</tt> in the example, produces the following list (<tt>[...]</tt> indicates omissions):
 
     $ python show_hdf5.py dca_sp.hdf5
 	
