@@ -8,7 +8,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 
 * Intel Core i7-4980HQ @ 2.8GHz (4 cores)
 * MPI enabled (8 tasks)
-* `"measurements-per-process-and-accumulator"`: 12500
+* `"measurements"`: 100000
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]
 * **~110 min**
 
@@ -17,7 +17,7 @@ In this example calculation, we study superconductivity in the 2D single-band Hu
 * Intel Xeon E5-2695 v4 @ 2.10GHz (18 cores), 2 sockets per compute node
 * MPI enabled: 25 nodes, 2 tasks per node
 * Threaded Monte Carlo solver: `"walkers": 14`, `"accumulators": 20`
-* `"measurements-per-process-and-accumulator"`: 1000
+* `"measurements"`: 100000
 * T = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.095, 0.09, 0.085, 0.08, 0.075, 0.07]
 * **~9 min**
 
@@ -60,7 +60,7 @@ Use the [cooldown script](https://github.com/CompFUSE/DCA/blob/master/tools/cool
     temps = [1, 0.75, 0.5, 0.25, 0.125, 0.1, 0.09, 0.08, 0.07]  # Or smaller steps.
     T_analysis = 0.1
 
-We provide preconfigured input templates specific for this tutorial in the tutorial's directory: [<tt>input_sp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_tp.json.in). Only the parameters `"measurements-per-process-and-accumulator"`, `"walkers"` and `"accumulators"` need to be adjusted according to system specifications and compute resources. In order to get meaningful results, the **total number measurements** (= #tasks x #accumulators x #measurements-per-process-and-accumulator) should be at least **100 000**.  
+We provide preconfigured input templates specific for this tutorial in the tutorial's directory: [<tt>input_sp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_sp.json.in) and [<tt>input_tp.json.in</tt>](https://github.com/CompFUSE/DCA/blob/master/tutorials/tc/input_tp.json.in). The parameters `"measurements"` can be adjusted according to system specifications, compute resources, and desired accuracy. In order to get meaningful results, the number of measurements  **100 000**.  
 
 Revise the generated batch scripts for the **dca** (`job.dca_*`) and **analysis** (`job.analysis_*`) jobs and adjust resources, if necessary.
 
