@@ -401,8 +401,8 @@ Number of warm-up sweeps.
 `"sweeps-per-measurement":` double (1.)  
 Number of sweeps per measurement.
 
-`"measurements-per-process-and-accumulator":` integer (100)  
-Number of independent measurements each accumulator on each process executes.
+`"measurements":` integer (100)  
+Number of independent measurements for each Monte Carlo iteration.
 
 
 <br></br>
