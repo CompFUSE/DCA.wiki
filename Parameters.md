@@ -402,7 +402,7 @@ Number of warm-up sweeps.
 Number of sweeps per measurement.
 
 `"measurements":` integer (100)  
-Number of independent measurements for each Monte Carlo iteration.
+Number of independent measurements in each Monte Carlo iteration.
 
 
 <br></br>
@@ -422,7 +422,7 @@ Number of additional steps a walker does if all accumulators are busy.
             "seed": 42,
             "warm-up-sweeps": 40,
             "sweeps-per-measurement": 4.,
-            "measurements-per-process-and-accumulator": 200,
+            "measurements": 1000000,
 
             "threaded-solver": {
                 "walkers": 3,
