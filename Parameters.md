@@ -411,8 +411,13 @@ Additional parameters for threaded Monte Carlo solvers.
 Number of Monte Carlo walkers.  
 `"accumulators:"` integer (1)  
 Number of Monte Carlo accumulators.  
-`"additional-steps":` integer (0) **DEPRECATED**  
-Number of additional steps a walker does if all accumulators are busy.
+`"shared-walk-and-accumulation-thread":` boolean(false)
+When this mode is activated, each thread will run an instance of a walker and an accumulator. This parameter is ignored if the numbers of walkers and accumulators are different.
+`"error-computation-type:"`  string("NONE")
+Determines the type of error computation that will be performed during the last Monte Carlo iteration. Possible options are:
+- "NONE"
+- "STANDARD_DEVIATION"
+- "JACK_KNIFE"
 
 #### Example
 	
@@ -422,10 +427,12 @@ Number of additional steps a walker does if all accumulators are busy.
             "warm-up-sweeps": 40,
             "sweeps-per-measurement": 4.,
             "measurements": 1000000,
+            "error-computation-type": "JACK_KNIFE",
 
             "threaded-solver": {
                 "walkers": 3,
-                "accumulators": 5
+                "accumulators": 5,
+                "shared-walk-and-accumulation-thread": false
             }
         }
     }
