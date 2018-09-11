@@ -537,7 +537,7 @@ Transferred frequency &omega;.
 Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> = 2*n*&pi;/&beta;.
 
 `"compute-all-transfers":` boolean (false)\
-When this mode is activated all possible positive frequency transfers, up to and including the transfer with index "four-point-fermionic-frequencies". All possible momentum transfers will be computed as well, ignoring the parameter "momentum-transfer".
+When this mode is activated all possible positive frequency transfers, up to and including the transfer with index "frequency-transfer". All possible momentum transfers will be computed as well, ignoring the parameter "momentum-transfer".
 
 #### Example
 	
