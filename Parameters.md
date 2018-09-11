@@ -416,7 +416,6 @@ Additional parameters for threaded Monte Carlo solvers.
 Number of Monte Carlo walkers.  
 `"accumulators:"` integer (1)  
 Number of Monte Carlo accumulators.  
-
 `"shared-walk-and-accumulation-thread":` boolean (false)
 When this mode is activated, each thread will run an instance of a walker and an accumulator. This parameter is ignored if the numbers of walkers and accumulators are different.
 
@@ -537,7 +536,7 @@ Must be an element of the reciprocal lattice of the DCA cluster (|| **q** - **K*
 Transferred frequency &omega;.   
 Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> = 2*n*&pi;/&beta;.
 
-`"compute-all-transfers":` boolean(false)
+`"compute-all-transfers":` boolean (false)
 When this mode is activated all possible positive frequency transfers, up to and including the transfer with index "four-point-fermionic-frequencies". All possible momentum transfers will be computed as well, ignoring the parameter "momentum-transfer".
 
 #### Example
