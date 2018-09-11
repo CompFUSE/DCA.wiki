@@ -339,7 +339,6 @@ The elements of the domain are (*n* = HTS-bosonic-frequencies):
 `"four-point-fermionic-frequencies":`  integer (1)  
 Used to initialize <tt>vertex_frequency_domain<COMPACT/COMPACT_POSITIVE/EXTENDED/EXTENDED_POSITIVE></tt>, that is the fermionic Matsubara frequency mesh for measuring four-point quantities.
 
-
 <br></br>
 **Subgroup** `"real-frequency":`  
 `"min":` double (-10.)  
@@ -529,6 +528,9 @@ Must be an element of the reciprocal lattice of the DCA cluster (|| **q** - **K*
 `"frequency-transfer"` integer (0)  
 Transferred frequency &omega;.   
 Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> = 2*n*&pi;/&beta;.
+
+`"compute-all-transfers":` boolean(false)
+When this mode is activated all possible positive frequency transfers, up to and including the transfer with index "four-point-fermionic-frequencies". All possible momentum transfers will be computed as well, ignoring the parameter "momentum-transfer".
 
 #### Example
 	
