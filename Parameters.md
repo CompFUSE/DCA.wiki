@@ -545,7 +545,8 @@ When this mode is activated all possible positive frequency transfers, up to and
         "four-point": {
             "type": "PARTICLE_PARTICLE_UP_DOWN",
             "momentum-transfer": [0., 0.],
-            "frequency-transfer": 0
+            "frequency-transfer": 0,
+            "compute-all-transfers": false
         }
     }
 		
