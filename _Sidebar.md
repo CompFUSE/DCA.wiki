@@ -1,6 +1,7 @@
 ## Contents
 
 * [Building](https://github.com/CompFUSE/DCA/wiki/Building)
+    * [Building on Titan](https://github.com/CompFUSE/DCA/wiki/Building-on-Titan)
 * [CMake options](https://github.com/CompFUSE/DCA/wiki/CMake-options)
 * [Parameters](https://github.com/CompFUSE/DCA/wiki/Parameters)
 * [Running](https://github.com/CompFUSE/DCA/wiki/Running)
