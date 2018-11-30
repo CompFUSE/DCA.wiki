@@ -85,3 +85,7 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
     Note that on hybrid CPU-GPU systems, you have to set `CRAY_CUDA_MPS` (formerly `CRAY_CUDA_PROXY`) to 1, since some of the tests that use the GPU run multiple MPI tasks per node:
 	
         $ export CRAY_CUDA_MPS=1
+
+## Further reading
+
+[How to build DCA++ on ORNL's Titan supercomputer](https://github.com/CompFUSE/DCA/wiki/Building-on-Titan)
