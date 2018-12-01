@@ -242,7 +242,7 @@ Number of tail frequencies used for updating the chemical potential.
 
 <br></br>
 **Subgroup** `"DCA+":`  
-`do-DCA+`: boolean (false)  
+`"do-DCA+"`: boolean (false)  
 Use the DCA<sup>+</sup> algorithm with a continuous lattice self-energy.
 
 `"deconvolution-iterations":` integer (16)  
