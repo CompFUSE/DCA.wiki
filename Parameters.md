@@ -606,7 +606,7 @@ Only keep energy eigenvalues *E* for which e<sup>-*&beta;E*</sup> > *eigenvalue-
 ## Double-counting parameters
 
 Defined in <tt>double_counting_parameters.hpp</tt>.  
-Only required for LDA+DCA<sup>(+)</sup>.
+Only required for LDA+DMFT.
 
 **Group** `"double-couting":`
 
