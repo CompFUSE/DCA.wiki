@@ -3,7 +3,7 @@ CMake options can either be specified with the <tt>-D </tt> flag:
 
 	$ cmake /path/to/source -D<variable1>=<value1> -D<variable2>=<value2> ...
 	
-or using the **ccmake** interface, that is launched in the exisiting build directory (**after** cmake was called) with:
+or using the **ccmake** interface, which is launched in the exisiting build directory (**after** cmake was called) with:
 
 	$ ccmake .
 
