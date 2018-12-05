@@ -417,7 +417,7 @@ Number of Monte Carlo walkers.
 `"accumulators":` integer (1)  
 Number of Monte Carlo accumulators.  
 `"shared-walk-and-accumulation-thread":` boolean (false)\
-When this mode is activated, each thread will run an instance of a walker and an accumulator. This parameter is ignored if the numbers of walkers and accumulators are different.
+When this mode is activated, each thread will run an instance of a walker and an accumulator. This parameter is ignored if the numbers of walkers and accumulators are different.\
 `"fix-meas-per-walker":` boolean(false)\
 The number of sweeps performed by each walker is fixed a priori, avoiding possible bias in the sampling of faster walkers.
 
