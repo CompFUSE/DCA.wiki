@@ -414,7 +414,7 @@ Determines the type of error computation that will be performed during the last 
 Additional parameters for threaded Monte Carlo solvers.  
 `"walkers":` integer (1)  
 Number of Monte Carlo walkers.  
-`"accumulators:"` integer (1)  
+`"accumulators":` integer (1)  
 Number of Monte Carlo accumulators.  
 `"shared-walk-and-accumulation-thread":` boolean (false)\
 When this mode is activated, each thread will run an instance of a walker and an accumulator. This parameter is ignored if the numbers of walkers and accumulators are different.
