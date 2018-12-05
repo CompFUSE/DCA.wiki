@@ -449,7 +449,7 @@ The following parameter groups are *mutually exclusive*.
 Used if *CT-AUX* is selected as the cluster solver.
 
 `"expansion-parameter-K":` double (1.)  
-The perturbation order in the CT-AUX algorithm increases linearly with the expasion parameter *K*.  
+The perturbation order in the CT-AUX algorithm increases linearly with the expansion parameter *K*.  
 While *K* is only subject to the restriction of being positive, values of the order of 1 have proven to be a good choice [3].
 
 `"initial-configuration-size":` integer (10)  
