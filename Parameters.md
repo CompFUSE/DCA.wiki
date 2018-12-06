@@ -102,7 +102,7 @@ The following groups are *mutually exclusive*.
 ### Single-band Hubbard model
 
 **Group** `"single-band-Hubbard-model":`  
-Used if *square lattice* or *triangular lattice* is selected.
+Used if *square lattice* or *triangular lattice* are selected.
 
 `"t":` double (0.)  
 Nearest neighbor hopping parameter.
