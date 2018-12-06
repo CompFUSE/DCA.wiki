@@ -501,7 +501,7 @@ Cut-off parameter for imaginary frequency tail of self-energy.
 `"shifts-per-sweep":` double (0.5)  
 The fraction of insert/removal steps is given by  
 &nbsp;&nbsp;&nbsp;&nbsp; *steps-per-sweep/(steps-per-sweep + shifts-per-sweep)*,  
-while the fraction of segmenents shifts is  
+while the fraction of segments shifts is  
 &nbsp;&nbsp;&nbsp;&nbsp; *shifts-per-sweep/(steps-per-sweep + shifts-per-sweep)*.
 
 #### Example
