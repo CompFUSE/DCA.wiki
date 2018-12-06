@@ -534,7 +534,7 @@ Four-point type, options are:
 Transferred momentum **q**.  
 Must be an element of the reciprocal lattice of the DCA cluster (|| **q** - **K**<sub>DCA</sub> ||<sub>2</sub> < 10<sup>-3</sup>).  
 
-`"frequency-transfer"` integer (0)  
+`"frequency-transfer":` integer (0)  
 Transferred frequency &omega;.   
 Given as the index *n* of the bosonic Matsubara frequency &omega;<sub>*n*</sub> = 2*n*&pi;/&beta;.
 
