@@ -89,4 +89,5 @@ We provide python scripts to prepare input files and job scripts to do a cooldow
 ## Further reading
 
 [How to build DCA++ on ORNL's Titan supercomputer](https://github.com/CompFUSE/DCA/wiki/Building-on-Titan)
+
 [How to build DCA++ on ORNL's Summit supercomputer](https://github.com/CompFUSE/DCA/wiki/Building-on-Summit)
