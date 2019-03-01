@@ -14,7 +14,7 @@
 
 4. Use CMake to configure the build and generate the build files:
 
-        $ cmake -C ../build-aux/summit.cmake -DCMAKE_BUILD_TYPE=Release ..
+        $ cmake -C ../dca_source/build-aux/summit.cmake -DCMAKE_BUILD_TYPE=Release ../dca_source
 
     Note that setting `CMAKE_BUILD_TYPE` to `Release` adds compiler optimization flags that we want for production builds.
 
