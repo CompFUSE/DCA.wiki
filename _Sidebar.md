@@ -12,3 +12,4 @@
 * [Tutorials](https://github.com/CompFUSE/DCA/wiki/Tutorials)
     * [Superconducting transition temperature _T<sub>c</sub>_](https://github.com/CompFUSE/DCA/wiki/Tutorial:-Tc)
 * [References](https://github.com/CompFUSE/DCA/wiki/References)
+* [Coding style](https://github.com/CompFUSE/DCA/wiki/Coding-style)
