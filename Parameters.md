@@ -528,14 +528,23 @@ Defined in <tt>four_point_parameters.hpp</tt>.
 
 **Group** `"four-point":`
 
-`"type":` string ("NONE")  
-Four-point type, options are:
+`"particle-hole-transverse":` boolean (false)  
+Accumulate in particle-hole-transverse channel.
 
-* "NONE"
-* "PARTICLE_PARTICLE_UP_DOWN"
-* "PARTICLE_HOLE_CHARGE"
-* "PARTICLE_HOLE_MAGNETIC"
-* "PARTICLE_HOLE_TRANSVERSE"
+`"particle-hole-magnetic":` boolean (false)  
+Accumulate in particle-hole-magnetic channel.
+
+`"particle-hole-charge":` boolean (false)  
+Accumulate in particle-hole-charge channel.
+
+`"particle-hole-longitudinal-up-up":` boolean (false)  
+Accumulate in particle-hole-longitudinal-up-up channel.
+
+`"particle-hole-longitudinal-up-down":` boolean (false)  
+Accumulate in particle-hole-longitudinal-up-down channel.
+
+`"particle-particle-up-down":` boolean (false)  
+Accumulate in particle-particle-up-down channel.
 
 `"momentum-transfer":` array of doubles (null vector with the dimension of the lattice, e.g. for a 2D lattice: [0., 0.])  
 Transferred momentum **q**.  
@@ -552,7 +561,13 @@ When this mode is activated all possible positive frequency transfers, up to and
 	
     {
         "four-point": {
-            "type": "PARTICLE_PARTICLE_UP_DOWN",
+            "particle-hole-transverse": false,
+            "particle-hole-magnetic": false,
+            "particle-hole-charge": false,
+            "particle-hole-longitudinal-up-up": false,
+            "particle-hole-longitudinal-up-down": false,
+            "particle-particle-up-down": true,
+
             "momentum-transfer": [0., 0.],
             "frequency-transfer": 0,
             "compute-all-transfers": false
