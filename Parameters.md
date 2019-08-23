@@ -416,6 +416,9 @@ Determines the type of error computation that will be performed during the last 
 - "STANDARD_DEVIATION"
 - "JACK_KNIFE"
 
+`"store-configuration"` : boolean (false)
+If true, the vertex configuration is stored between DCA iterations to initialize the walkers of the following iteration.
+
 <br></br>
 **subgroup** `"threaded-solver":`  
 Additional parameters for threaded Monte Carlo solvers.  
