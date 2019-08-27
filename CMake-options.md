@@ -84,7 +84,7 @@ In some cases it is necessary to set the environment variable <tt>CUDA_LIB_PATH<
 |:-------------------------------|:-------------------|:---------------------------------------|
 | DCA_CLUSTER_SOLVER             | CT-AUX             | The cluster solver for the DCA<sup>(+)</sup> loop. Options are: CT-AUX, SS-CT-HYB. |
 | DCA_WITH_THREADED_SOLVER       | ON                 | Use multiple walker and accumulator threads in the cluster solver. |
-| DCA_LATTICE                    | square             | Lattice type, options are: bilayer, square, triangular. |
+| DCA_LATTICE                    | square             | Lattice type, options are: bilayer, square, triangular, twoband_chain, singleband_chain. |
 | DCA_POINT_GROUP                | D4                 | Point group symmetry, options are: C6, D4. |
 | DCA_MODEL                      | tight-binding      | Model type, options are: tight-binding. |
 | DCA_RNG                        | std::mt19937_64    | Random number generator, options are: std::mt19937_64, std::ranlux48, custom. <br> See [Random number generator](https://github.com/CompFUSE/DCA/wiki/Random-number-generator) for details. |
