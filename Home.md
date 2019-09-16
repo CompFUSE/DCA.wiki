@@ -2,8 +2,7 @@
 
 * [Building](https://github.com/CompFUSE/DCA/wiki/Building)
 * [CMake options](https://github.com/CompFUSE/DCA/wiki/CMake-options)
-* [Parameters]
-(https://github.com/CompFUSE/DCA/blob/master/misc/wiki/Parameters.md)
+* [Parameters](https://github.com/CompFUSE/DCA/blob/master/misc/wiki/Parameters.md)
 * [Running](https://github.com/CompFUSE/DCA/wiki/Running)
 * [Output (HDF5)](https://github.com/CompFUSE/DCA/wiki/Output-(HDF5))
 * [Function library](https://github.com/CompFUSE/DCA/wiki/Function-library)
