@@ -3,7 +3,7 @@
 ### DCA++
 * [DCA++: A software framework to solve correlated electron problems with modern quantum cluster methods](https://doi.org/10.1016/j.cpc.2019.01.006)  
 U. R. Hähner, G. Alvarez, T. A. Maier, R. Solcà, P. Staar, M. S. Summers, and T. C. Schulthess,  
-Comput. Phys. Commun. (2019), 10.1016/j.cpc.2019.01.006.
+Comput. Phys. Commun. 246 (2020) 106709.
 
 * [Taking a Quantum Leap in Time to Solution for Simulations of High-Tc Superconductors](https://dl.acm.org/citation.cfm?id=2503282)  
 P. Staar, T. A. Maier, M. S. Summers, G. Fourestey, R. Solca, and T. C. Schulthess,  
