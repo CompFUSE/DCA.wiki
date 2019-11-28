@@ -6,7 +6,7 @@ U. R. Hähner, G. Alvarez, T. A. Maier, R. Solcà, P. Staar, M. S. Summers, and 
 Comput. Phys. Commun. **246**, 106709 (2020).
 
 * [Accelerating DCA++ (Dynamical Cluster Approximation) Scientific Application on the Summit Supercomputer](https://ieeexplore.ieee.org/document/8891643)  
-G. Balduzzi, A. Chatterjee, Y. Wai Li, P. W. Doak, U. R. Hähner, E. F. D'Azevedo, T. A. Maier and T. C. Schulthess  
+G. Balduzzi, A. Chatterjee, Y. W. Li, P. W. Doak, U. R. Hähner, E. F. D'Azevedo, T. A. Maier and T. C. Schulthess  
 Proc. 28th Int. Conf. on Parallel Architectures and Compilation Techniques (2019), pp. 433 - 444.
 
 * [DCA++ project: Sustainable and scalable development of a high-performance research code](https://iopscience.iop.org/article/10.1088/1742-6596/1290/1/012017)  
