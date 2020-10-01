@@ -17,7 +17,7 @@ Building DCA++ requires a set of tools and libraries:
 
 To enable the GPU support:
 
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0, 7.5, 8.0, 10.2, 11.0)
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0, 7.5, 8.0, 10.1, 10.2, 11.0)
 
 * [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.5.1 with CUDA 10.1)
 
