@@ -2,7 +2,7 @@
 
 Building DCA++ requires a set of tools and libraries:
 
-* C++14 compiler (tested: clang >= 3.5, gcc >= 4.9)
+* C++17 compiler (tested: gcc >= 7.5.0)
 
 * [CMake](https://cmake.org) >= 3.3  
 
@@ -17,21 +17,30 @@ Building DCA++ requires a set of tools and libraries:
 
 To enable the GPU support:
 
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0, 7.5 and 8.0)
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) (tested: 7.0, 7.5, 8.0, 10.2, 11.0)
 
-* [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.0.0 with CUDA 7.0 and 2.2.0 with CUDA 7.5 and 8.0)
+* [MAGMA](http://icl.cs.utk.edu/magma) (tested: 2.5.1 with CUDA 10.1)
 
 Further optional requirements:
-
-* [EasyBuild](http://easybuilders.github.io/easybuild/)  
-We maintain a set of easyconfig files to build DCA++'s dependencies on Cray systems.
-Currently supported machines are CSCS' Piz Daint (Hybrid Cray XC50 / XC40) and ORNL's Titan (Cray XK7).
 
 * [Python](https://www.python.org), [NumPy](http://www.numpy.org), [SciPy](http://www.scipy.org), [Matplotlib](http://matplotlib.org), [h5py](http://www.h5py.org)  
 We provide python scripts to prepare input files and job scripts to do a cooldown (see [Running](https://github.com/CompFUSE/DCA/wiki/Running)) and for analyzing and plotting simulation results.
 
+## Building steps (supported clusters)
+We provide scripts to load the modules and set the correct cmake variables for a set of compute clusters. The scripts are located in `build-aux`. For example building with tests on [Summit](https://www.olcf.ornl.gov/olcf-resources/compute-systems/summit/) is done by
+```
+git clone https://github.com/CompFUSE/DCA
+cd DCA; mkdir -p build; cd build
+source ../build-aux/summit_load_modules.sh
+cmake -C ../build-aux/summit.cmake -DDCA_WITH_TESTS_FAST=ON -DDCA_WITH_TESTS_EXTENSIVE=ON  ..
+make -j 16
+```
+The tests can be run from a compute node with 
+```
+ctest
+```
 
-## Building steps
+## Building steps (general)
 
 1. Clone the [DCA++ repository](https://github.com/CompFUSE/DCA) to obtain the latest version of the master branch:
 
